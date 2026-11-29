@@ -1,3 +1,11 @@
+## 2026-11-29 21:21
+
+**Modified services:**
+
+- [backup](processed/backup.json)
+  - Billing metric added: [Backup External AWSBackup-DataTransfer] 💡
+
+
 ## 2026-11-20 23:22
 
 **Modified services:**
