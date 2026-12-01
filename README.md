@@ -1,3 +1,92 @@
+## 2026-12-01 20:28
+
+**Modified services:**
+
+- [rds-db2-ondemand](processed/rds-db2-ondemand.json)
+  - Billing metric removed: -P45B5_l21fcZ_wkHzsM4egbyEs_ZkqnT-r-uvPJL6g V1 💥
+  - Billing metric removed: 4RWbWF6aCrL5XhZf6ikX5D2KECkIt-WeBFz_sRv5lWc V1 💥
+  - Billing metric removed: AGW_GZMlKp-beUvMFtjRBUfKgoXjUiA4xfujxbYsqgY V1 💥
+  - Billing metric removed: DKTixUJaxOL6ZTA94QfvLQLW4SMZdQA-7SSLPyW9mNY V1 💥
+  - Billing metric removed: E4hpwGqDxTttoR_4OUo-7Y1v1dMvv0RMMX0xOJkP6n8 V1 💥
+  - Billing metric removed: l0wGjiBP1P6rxw1jaLsGWlEZIbnP46WLSiO4ohFIgrI V1 💥
+  - Billing metric removed: q8imtdcNnoIYU_-mb6V_Nw_uiCvA6BDE_b3-BSqSEjU V1 💥
+  - Billing metric removed: sqbnwk5nMvo7vmi4qNBe4MySastwM0NwQY-3shjnV34 V1 💥
+
+- [rds-mysql-ondemand](processed/rds-mysql-ondemand.json)
+  - Billing metric removed: -P45B5_l21fcZ_wkHzsM4egbyEs_ZkqnT-r-uvPJL6g V1 💥
+  - Billing metric removed: 4RWbWF6aCrL5XhZf6ikX5D2KECkIt-WeBFz_sRv5lWc V1 💥
+  - Billing metric removed: 6_AuqYSZ--MqQt9MN77rx88l9WoZzX8F6UcHLfPcYb4 V1 💥
+  - Billing metric removed: 6qLf6a4tDShnCOS6W24ud2NwdsSIbjtNn94NofLmr3Q V1 💥
+  - Billing metric removed: AGW_GZMlKp-beUvMFtjRBUfKgoXjUiA4xfujxbYsqgY V1 💥
+  - Billing metric removed: DKTixUJaxOL6ZTA94QfvLQLW4SMZdQA-7SSLPyW9mNY V1 💥
+  - Billing metric removed: E4hpwGqDxTttoR_4OUo-7Y1v1dMvv0RMMX0xOJkP6n8 V1 💥
+  - Billing metric removed: ZqgDjf2ShbQtjjwXDedw1-eRqI3VnJhMDGbKhx7iTYk V1 💥
+  - Billing metric removed: l0wGjiBP1P6rxw1jaLsGWlEZIbnP46WLSiO4ohFIgrI V1 💥
+  - Billing metric removed: q8imtdcNnoIYU_-mb6V_Nw_uiCvA6BDE_b3-BSqSEjU V1 💥
+  - Billing metric removed: rQ2GdIiqmt9ZngKeyIQK-iXuM-f89IW6-dhgW1IapQU V1 💥
+  - Billing metric removed: sqbnwk5nMvo7vmi4qNBe4MySastwM0NwQY-3shjnV34 V1 💥
+  - Billing metric removed: ttZhdFArDcLRg4dZlr4nhjMKwt9B-kRQXKcq-UEE6r4 V1 💥
+  - Billing metric removed: wV9onglEEtLRmklBu3YaOnuVFPC9H7B4WcqWt-dA9U8 V1 💥
+  - Billing metric removed: wtBi-x9hCQxUp8_Om9yqAl07bTbskuD1RqNAWB58mDA V1 💥
+  - Billing metric removed: xwua8y1I371_i8GKw4mWGBoysYLZskA6F7Eq-pNzmk8 V1 💥
+
+- [rds-postgresql-ondemand](processed/rds-postgresql-ondemand.json)
+  - Billing metric removed: -P45B5_l21fcZ_wkHzsM4egbyEs_ZkqnT-r-uvPJL6g V1 💥
+  - Billing metric removed: 4RWbWF6aCrL5XhZf6ikX5D2KECkIt-WeBFz_sRv5lWc V1 💥
+  - Billing metric removed: 6_AuqYSZ--MqQt9MN77rx88l9WoZzX8F6UcHLfPcYb4 V1 💥
+  - Billing metric removed: 6qLf6a4tDShnCOS6W24ud2NwdsSIbjtNn94NofLmr3Q V1 💥
+  - Billing metric removed: AGW_GZMlKp-beUvMFtjRBUfKgoXjUiA4xfujxbYsqgY V1 💥
+  - Billing metric removed: DKTixUJaxOL6ZTA94QfvLQLW4SMZdQA-7SSLPyW9mNY V1 💥
+  - Billing metric removed: E4hpwGqDxTttoR_4OUo-7Y1v1dMvv0RMMX0xOJkP6n8 V1 💥
+  - Billing metric removed: ZqgDjf2ShbQtjjwXDedw1-eRqI3VnJhMDGbKhx7iTYk V1 💥
+  - Billing metric removed: l0wGjiBP1P6rxw1jaLsGWlEZIbnP46WLSiO4ohFIgrI V1 💥
+  - Billing metric removed: q8imtdcNnoIYU_-mb6V_Nw_uiCvA6BDE_b3-BSqSEjU V1 💥
+  - Billing metric removed: rQ2GdIiqmt9ZngKeyIQK-iXuM-f89IW6-dhgW1IapQU V1 💥
+  - Billing metric removed: sqbnwk5nMvo7vmi4qNBe4MySastwM0NwQY-3shjnV34 V1 💥
+  - Billing metric removed: ttZhdFArDcLRg4dZlr4nhjMKwt9B-kRQXKcq-UEE6r4 V1 💥
+  - Billing metric removed: wV9onglEEtLRmklBu3YaOnuVFPC9H7B4WcqWt-dA9U8 V1 💥
+  - Billing metric removed: wtBi-x9hCQxUp8_Om9yqAl07bTbskuD1RqNAWB58mDA V1 💥
+  - Billing metric removed: xwua8y1I371_i8GKw4mWGBoysYLZskA6F7Eq-pNzmk8 V1 💥
+
+- [rds-oracle-ondemand](processed/rds-oracle-ondemand.json)
+  - Billing metric removed: -P45B5_l21fcZ_wkHzsM4egbyEs_ZkqnT-r-uvPJL6g V1 💥
+  - Billing metric removed: 4RWbWF6aCrL5XhZf6ikX5D2KECkIt-WeBFz_sRv5lWc V1 💥
+  - Billing metric removed: AGW_GZMlKp-beUvMFtjRBUfKgoXjUiA4xfujxbYsqgY V1 💥
+  - Billing metric removed: DKTixUJaxOL6ZTA94QfvLQLW4SMZdQA-7SSLPyW9mNY V1 💥
+  - Billing metric removed: E4hpwGqDxTttoR_4OUo-7Y1v1dMvv0RMMX0xOJkP6n8 V1 💥
+  - Billing metric removed: l0wGjiBP1P6rxw1jaLsGWlEZIbnP46WLSiO4ohFIgrI V1 💥
+  - Billing metric removed: q8imtdcNnoIYU_-mb6V_Nw_uiCvA6BDE_b3-BSqSEjU V1 💥
+  - Billing metric removed: sqbnwk5nMvo7vmi4qNBe4MySastwM0NwQY-3shjnV34 V1 💥
+
+- [rds-mariadb-ondemand](processed/rds-mariadb-ondemand.json)
+  - Billing metric removed: -P45B5_l21fcZ_wkHzsM4egbyEs_ZkqnT-r-uvPJL6g V2 💥
+  - Billing metric removed: 4RWbWF6aCrL5XhZf6ikX5D2KECkIt-WeBFz_sRv5lWc V2 💥
+  - Billing metric removed: 6_AuqYSZ--MqQt9MN77rx88l9WoZzX8F6UcHLfPcYb4 V2 💥
+  - Billing metric removed: 6qLf6a4tDShnCOS6W24ud2NwdsSIbjtNn94NofLmr3Q V2 💥
+  - Billing metric removed: AGW_GZMlKp-beUvMFtjRBUfKgoXjUiA4xfujxbYsqgY V2 💥
+  - Billing metric removed: DKTixUJaxOL6ZTA94QfvLQLW4SMZdQA-7SSLPyW9mNY V2 💥
+  - Billing metric removed: E4hpwGqDxTttoR_4OUo-7Y1v1dMvv0RMMX0xOJkP6n8 V2 💥
+  - Billing metric removed: ZqgDjf2ShbQtjjwXDedw1-eRqI3VnJhMDGbKhx7iTYk V2 💥
+  - Billing metric removed: l0wGjiBP1P6rxw1jaLsGWlEZIbnP46WLSiO4ohFIgrI V2 💥
+  - Billing metric removed: q8imtdcNnoIYU_-mb6V_Nw_uiCvA6BDE_b3-BSqSEjU V2 💥
+  - Billing metric removed: rQ2GdIiqmt9ZngKeyIQK-iXuM-f89IW6-dhgW1IapQU V2 💥
+  - Billing metric removed: sqbnwk5nMvo7vmi4qNBe4MySastwM0NwQY-3shjnV34 V2 💥
+  - Billing metric removed: ttZhdFArDcLRg4dZlr4nhjMKwt9B-kRQXKcq-UEE6r4 V2 💥
+  - Billing metric removed: wV9onglEEtLRmklBu3YaOnuVFPC9H7B4WcqWt-dA9U8 V2 💥
+  - Billing metric removed: wtBi-x9hCQxUp8_Om9yqAl07bTbskuD1RqNAWB58mDA V2 💥
+  - Billing metric removed: xwua8y1I371_i8GKw4mWGBoysYLZskA6F7Eq-pNzmk8 V2 💥
+
+- [rds-sqlserver-ondemand](processed/rds-sqlserver-ondemand.json)
+  - Billing metric removed: -P45B5_l21fcZ_wkHzsM4egbyEs_ZkqnT-r-uvPJL6g V1 💥
+  - Billing metric removed: 4RWbWF6aCrL5XhZf6ikX5D2KECkIt-WeBFz_sRv5lWc V1 💥
+  - Billing metric removed: AGW_GZMlKp-beUvMFtjRBUfKgoXjUiA4xfujxbYsqgY V1 💥
+  - Billing metric removed: DKTixUJaxOL6ZTA94QfvLQLW4SMZdQA-7SSLPyW9mNY V1 💥
+  - Billing metric removed: E4hpwGqDxTttoR_4OUo-7Y1v1dMvv0RMMX0xOJkP6n8 V1 💥
+  - Billing metric removed: l0wGjiBP1P6rxw1jaLsGWlEZIbnP46WLSiO4ohFIgrI V1 💥
+  - Billing metric removed: q8imtdcNnoIYU_-mb6V_Nw_uiCvA6BDE_b3-BSqSEjU V1 💥
+  - Billing metric removed: sqbnwk5nMvo7vmi4qNBe4MySastwM0NwQY-3shjnV34 V1 💥
+
+
 ## 2026-11-29 21:21
 
 **Modified services:**
