@@ -1,3 +1,602 @@
+## 2026-12-04 16:25
+
+**Modified services:**
+
+- [neptune](processed/neptune.json)
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.12xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5d.16xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.24xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5.16xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5d.4xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.2xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.4xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5.4xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5.large General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.16xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5.2xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5d.8xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5d.large General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5d.xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5.24xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.8xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5.8xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5d.24xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5d.2xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.large General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune General purpose Current Generation] Neptune IO optimized General purpose Current Generation db t3.medium General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5.12xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5d.12xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.32xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5.xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Current Generation] 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6g.2xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6g.8xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune General purpose Current Generation] Neptune IO optimized General purpose Current Generation db t4g.medium General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6g.large General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6g.12xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6g.4xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6g.xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6g.16xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r4.8xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r4.large General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r4.2xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r4.xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r4.4xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6gd.8xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6gd.16xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2iedn.24xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2iedn.16xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6gd.xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2iedn.xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2iedn.4xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2iedn.8xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6gd.large General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2iedn.32xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2iedn.2xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6gd.2xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6gd.12xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6gd.4xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2g.12xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2g.xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2g.large General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2g.8xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2g.2xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2g.4xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2g.16xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2gd.4xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2gd.12xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2gd.8xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2gd.large General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2gd.xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2gd.16xlarge General Purpose-Aurora 💥
+  - Billing metric removed: [Neptune Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2gd.2xlarge General Purpose-Aurora 💥
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.12xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5d.16xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.24xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5.16xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5d.4xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.2xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.4xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5.4xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5.large General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.16xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5.2xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5d.8xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5d.large General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5d.xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5.24xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.8xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5.8xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5d.24xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5d.2xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.large General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized General purpose Current Generation] Neptune IO optimized General purpose Current Generation db t3.medium General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5.12xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5d.12xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6i.32xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r5.xlarge General Purpose-Aurora 💡
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Hong Kong) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Hong Kong) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Hong Kong) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Hong Kong) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Hong Kong) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Hong Kong) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Hong Kong) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Hong Kong) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Hong Kong) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Hong Kong) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r8g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r8g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r8g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r8g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r8g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Tokyo) (Instance Type: db.r8g.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r8g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r8g.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r8g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r8g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r8g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r8g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Seoul) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Osaka) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Osaka) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Osaka) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Osaka) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Osaka) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Osaka) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r8g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r8g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r8g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r8g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r8g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r8g.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Mumbai) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Singapore) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r8g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r8g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r8g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r8g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r8g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r8g.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Sydney) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Jakarta) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Jakarta) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Jakarta) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Jakarta) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Jakarta) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Jakarta) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Jakarta) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Jakarta) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Jakarta) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r8g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r8g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r8g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r8g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r8g.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Melbourne) (Instance Type: db.r8g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Malaysia) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Malaysia) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Malaysia) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Malaysia) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Malaysia) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Malaysia) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Asia Pacific (Malaysia) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada (Central) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada West (Calgary) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada West (Calgary) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada West (Calgary) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada West (Calgary) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada West (Calgary) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada West (Calgary) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada West (Calgary) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada West (Calgary) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada West (Calgary) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada West (Calgary) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada West (Calgary) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada West (Calgary) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada West (Calgary) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada West (Calgary) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada West (Calgary) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] Canada West (Calgary) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r8g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r8g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r8g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r8g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r8g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Frankfurt) (Instance Type: db.r8g.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r8g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r8g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r8g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r8g.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r8g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Stockholm) (Instance Type: db.r8g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r8g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r8g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r8g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r8g.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r8g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r8g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Spain) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r8g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r8g.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r8g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r8g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r8g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r8g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Ireland) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (London) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Paris) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Paris) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Paris) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Paris) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Paris) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Paris) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Paris) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Paris) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] EU (Paris) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] South America (Sao Paulo) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] South America (Sao Paulo) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] South America (Sao Paulo) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] South America (Sao Paulo) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] South America (Sao Paulo) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] South America (Sao Paulo) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] South America (Sao Paulo) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r8g.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r8g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r8g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r8g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r8g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r8g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (N. Virginia) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r8g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r8g.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r8g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r8g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r8g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r8g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US East (Ohio) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] AWS GovCloud (US) (Instance Type: db.r8g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] AWS GovCloud (US) (Instance Type: db.r8g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] AWS GovCloud (US) (Instance Type: db.r8g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] AWS GovCloud (US) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] AWS GovCloud (US) (Instance Type: db.r8g.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] AWS GovCloud (US) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] AWS GovCloud (US) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] AWS GovCloud (US) (Instance Type: db.r8g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] AWS GovCloud (US) (Instance Type: db.r8g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r8g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r8g.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r7i.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r8g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r8g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r8g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r8g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (N. California) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r8g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r8g.48xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r7g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r7g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r8g.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r8g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r7i.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r7i.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r7g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r7i.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r7i.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r7i.24xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r8g.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r8g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r7g.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r7g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r8g.large) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r7i.8xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r7i.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r7g.4xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r7i.16xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r7g.xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r8g.12xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r8g.2xlarge) 💰
+  - Price changed: [Neptune Memory Optimized Current Generation] US West (Oregon) (Instance Type: db.r7i.48xlarge) 💰
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] 💡
+  - Billing metric added: [Neptune IO optimized Current Generation] 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6g.2xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6g.8xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized General purpose Current Generation] Neptune IO optimized General purpose Current Generation db t4g.medium General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6g.large General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6g.12xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6g.4xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6g.xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6g.16xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r4.8xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r4.large General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r4.2xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r4.xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r4.4xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6gd.8xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6gd.16xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2iedn.24xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2iedn.16xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6gd.xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2iedn.xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2iedn.4xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2iedn.8xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6gd.large General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2iedn.32xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2iedn.2xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6gd.2xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6gd.12xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db r6gd.4xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2g.12xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2g.xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2g.large General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2g.8xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2g.2xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2g.4xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2g.16xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2gd.4xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2gd.12xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2gd.8xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2gd.large General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2gd.xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2gd.16xlarge General Purpose-Aurora 💡
+  - Billing metric added: [Neptune IO optimized Memory Optimized Current Generation] Neptune IO optimized Memory Optimized Current Generation db x2gd.2xlarge General Purpose-Aurora 💡
+
+
 ## 2026-12-01 20:28
 
 **Modified services:**
