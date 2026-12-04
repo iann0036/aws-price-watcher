@@ -1,3 +1,12 @@
+## 2026-12-04 18:26
+
+**Modified services:**
+
+- [omics](processed/omics.json)
+  - Billing metric removed: [Compute Standard Instances Type per Instance-hrs] Compute Standard Instances omics m.xlarge per Instance-hrs 💥
+  - Billing metric added: [Compute General Purpose Type per Instance-hrs] Compute Standard Instances omics m.xlarge per Instance-hrs 💡
+
+
 ## 2026-12-04 16:25
 
 **Modified services:**
