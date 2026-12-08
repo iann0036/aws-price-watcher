@@ -1,3 +1,12 @@
+## 2026-12-08 00:40
+
+**Modified services:**
+
+- [workspaces](processed/workspaces.json)
+  - Billing metric removed: Windows Graphics g6.4xlarge 16vCPU Memory Root and User Volume AutoStop Billed by the hour License BYOL 💥
+  - Billing metric added: [Windows Graphics G6 AutoStop Billed by the hour BYOL] Windows Graphics g6.4xlarge 16vCPU Memory Root and User Volume AutoStop Billed by the hour License BYOL 💡
+
+
 ## 2026-12-04 18:26
 
 **Modified services:**
