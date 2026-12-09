@@ -244,6 +244,27 @@
                 "price": "0.0002500000",
                 "RegionlessRateCode": "m7Uh1T4flRTFhCjyieDiXfoquS8_CvjoyzpmvTLZuXA"
             },
+            "ICD10CMInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "9XRRYKZTED92S3AW.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "M1sy8FdPyNq7Jsy3AR_n0UeVju4_PGm2DUpZtW7Fgns"
+            },
+            "ICD10CMInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "9XRRYKZTED92S3AW.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "rzc-1rRDEcc2GHwt5rLdHavVpqh7DnSoDUsDIhFOwI8"
+            },
+            "ICD10CMInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "9XRRYKZTED92S3AW.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "GY5u6n-LtUx7A3Q4v_hsRn_9yszTfoJF7jojC0dFoTE"
+            },
             "DetectPHI": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -286,6 +307,27 @@
                 "price": "0.0007500000",
                 "RegionlessRateCode": "oXcXrZofSHPEEHi5TWTkfryZNiRas0QWAKmwQ_XcvT4"
             },
+            "PHIDetection Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "DSR2CMZ9Z3B6K6RF.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0014000000",
+                "RegionlessRateCode": "LvtDkSGEWuug1iNZQb5mjkEATN4fe9GdSETWJA4vyk8"
+            },
+            "PHIDetection Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "DSR2CMZ9Z3B6K6RF.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "eC4-78ibnGe20zwxJLnYuMcU2we0vdKMWfxWq0AZPp0"
+            },
+            "PHIDetection Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "DSR2CMZ9Z3B6K6RF.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "_W-HSki1lACWOTnsfhRAhcN1PcDs4VHPAB1tI44iv5U"
+            },
             "DetectEntities": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -327,6 +369,69 @@
                 "rateCode": "G7VPJN6KWYZAXM3B.JRTCKXETXF.VQ39PKQRBK",
                 "price": "0.0002500000",
                 "RegionlessRateCode": "mo7Bi4Tol6H2QMEe8viWj8sd0cuDWWG4qQT03ZQC9uQ"
+            },
+            "EntitiesDetection Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "HT2B7GUY7V8DDS7R.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0100000000",
+                "RegionlessRateCode": "pIhNFTLX5sN_vmHqUGA2D7rpT6JKjwfB_w6X1121_oY"
+            },
+            "EntitiesDetection Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "HT2B7GUY7V8DDS7R.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0050000000",
+                "RegionlessRateCode": "znnr7nWx2KsPJ3ZRKK5INSd2I3ASXDA34_-QZD6ND9A"
+            },
+            "EntitiesDetection Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "HT2B7GUY7V8DDS7R.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0010000000",
+                "RegionlessRateCode": "AFtAiSS1GoXh68fpBSHEmlyDGywwtGN1xaWE3qd2nbY"
+            },
+            "RxNormInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "TSVU7GJD5EAYHUEU.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "lTsx4ar4yWRA4GFINC447acfTWWUtgr61Toa-f-z12w"
+            },
+            "RxNormInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "TSVU7GJD5EAYHUEU.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "DGbBTzaRLD89cijRFsComwWxN2Bkrqju3H_sfdcd36I"
+            },
+            "RxNormInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "TSVU7GJD5EAYHUEU.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "7bTSK-Xfw02pEOzBg08Ne78U9ufcX52Y0dAsLPyqVK4"
+            },
+            "SNOMEDCTInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "W3A8FPQ8F89WQU4V.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0075000000",
+                "RegionlessRateCode": "N7jL27_cd4dFkaliy1VPDYdBylrmBQ7XP_wIZ6LujxE"
+            },
+            "SNOMEDCTInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "W3A8FPQ8F89WQU4V.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0037500000",
+                "RegionlessRateCode": "DxztC5sIU4jB97RHWJ7LEljT0nWjXidxzWhtUaTNJTk"
+            },
+            "SNOMEDCTInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "W3A8FPQ8F89WQU4V.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0007500000",
+                "RegionlessRateCode": "FvC1JDZyEQ-4QWJDzHAWPIUg155alU0-aOssMaR2HZ8"
             }
         },
         "Canada (Central)": {
@@ -561,6 +666,27 @@
                 "price": "0.0002500000",
                 "RegionlessRateCode": "m7Uh1T4flRTFhCjyieDiXfoquS8_CvjoyzpmvTLZuXA"
             },
+            "PHIDetection Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "E7QRN7MR2E2CB6RY.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0014000000",
+                "RegionlessRateCode": "LvtDkSGEWuug1iNZQb5mjkEATN4fe9GdSETWJA4vyk8"
+            },
+            "PHIDetection Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "E7QRN7MR2E2CB6RY.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "eC4-78ibnGe20zwxJLnYuMcU2we0vdKMWfxWq0AZPp0"
+            },
+            "PHIDetection Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "E7QRN7MR2E2CB6RY.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "_W-HSki1lACWOTnsfhRAhcN1PcDs4VHPAB1tI44iv5U"
+            },
             "InferSNOMEDCT": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -603,6 +729,27 @@
                 "price": "0.0002500000",
                 "RegionlessRateCode": "mo7Bi4Tol6H2QMEe8viWj8sd0cuDWWG4qQT03ZQC9uQ"
             },
+            "EntitiesDetection Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "NQYNNR3R5ZJG3VQ9.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0100000000",
+                "RegionlessRateCode": "pIhNFTLX5sN_vmHqUGA2D7rpT6JKjwfB_w6X1121_oY"
+            },
+            "EntitiesDetection Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "NQYNNR3R5ZJG3VQ9.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0050000000",
+                "RegionlessRateCode": "znnr7nWx2KsPJ3ZRKK5INSd2I3ASXDA34_-QZD6ND9A"
+            },
+            "EntitiesDetection Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "NQYNNR3R5ZJG3VQ9.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0010000000",
+                "RegionlessRateCode": "AFtAiSS1GoXh68fpBSHEmlyDGywwtGN1xaWE3qd2nbY"
+            },
             "DetectEntities": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -624,6 +771,27 @@
                 "price": "0.0010000000",
                 "RegionlessRateCode": "ylCZouJiJGq9OoCx72tcoWuB0bv9fixkT2QJJC0iWu0"
             },
+            "SNOMEDCTInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "WS767APPVC33ZKPJ.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0075000000",
+                "RegionlessRateCode": "N7jL27_cd4dFkaliy1VPDYdBylrmBQ7XP_wIZ6LujxE"
+            },
+            "SNOMEDCTInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "WS767APPVC33ZKPJ.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0037500000",
+                "RegionlessRateCode": "DxztC5sIU4jB97RHWJ7LEljT0nWjXidxzWhtUaTNJTk"
+            },
+            "SNOMEDCTInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "WS767APPVC33ZKPJ.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0007500000",
+                "RegionlessRateCode": "FvC1JDZyEQ-4QWJDzHAWPIUg155alU0-aOssMaR2HZ8"
+            },
             "DetectPHI": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -644,6 +812,48 @@
                 "rateCode": "XRQQU4DY9WWWHKCC.JRTCKXETXF.VQ39PKQRBK",
                 "price": "0.0002500000",
                 "RegionlessRateCode": "auf0jP7xvkMHoXv-5cfm7j1Hby_X0Zf49pSF2XLEjPU"
+            },
+            "RxNormInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "Y4W235BDCRVQ5K4G.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "lTsx4ar4yWRA4GFINC447acfTWWUtgr61Toa-f-z12w"
+            },
+            "RxNormInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "Y4W235BDCRVQ5K4G.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "DGbBTzaRLD89cijRFsComwWxN2Bkrqju3H_sfdcd36I"
+            },
+            "RxNormInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "Y4W235BDCRVQ5K4G.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "7bTSK-Xfw02pEOzBg08Ne78U9ufcX52Y0dAsLPyqVK4"
+            },
+            "ICD10CMInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "Y5M8YK6V3S38EUX9.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "M1sy8FdPyNq7Jsy3AR_n0UeVju4_PGm2DUpZtW7Fgns"
+            },
+            "ICD10CMInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "Y5M8YK6V3S38EUX9.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "rzc-1rRDEcc2GHwt5rLdHavVpqh7DnSoDUsDIhFOwI8"
+            },
+            "ICD10CMInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "Y5M8YK6V3S38EUX9.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "GY5u6n-LtUx7A3Q4v_hsRn_9yszTfoJF7jojC0dFoTE"
             }
         },
         "EU (Ireland)": {
@@ -857,6 +1067,27 @@
                 "price": "0.0002500000",
                 "RegionlessRateCode": "7bTSK-Xfw02pEOzBg08Ne78U9ufcX52Y0dAsLPyqVK4"
             },
+            "PHIDetection Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "653XVZTFSYPDUEVX.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0014000000",
+                "RegionlessRateCode": "LvtDkSGEWuug1iNZQb5mjkEATN4fe9GdSETWJA4vyk8"
+            },
+            "PHIDetection Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "653XVZTFSYPDUEVX.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "eC4-78ibnGe20zwxJLnYuMcU2we0vdKMWfxWq0AZPp0"
+            },
+            "PHIDetection Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "653XVZTFSYPDUEVX.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "_W-HSki1lACWOTnsfhRAhcN1PcDs4VHPAB1tI44iv5U"
+            },
             "InferRxNorm": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -920,6 +1151,27 @@
                 "price": "0.0002500000",
                 "RegionlessRateCode": "auf0jP7xvkMHoXv-5cfm7j1Hby_X0Zf49pSF2XLEjPU"
             },
+            "SNOMEDCTInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "BE8JCMHFNK2CBKB8.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0075000000",
+                "RegionlessRateCode": "N7jL27_cd4dFkaliy1VPDYdBylrmBQ7XP_wIZ6LujxE"
+            },
+            "SNOMEDCTInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "BE8JCMHFNK2CBKB8.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0037500000",
+                "RegionlessRateCode": "DxztC5sIU4jB97RHWJ7LEljT0nWjXidxzWhtUaTNJTk"
+            },
+            "SNOMEDCTInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "BE8JCMHFNK2CBKB8.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0007500000",
+                "RegionlessRateCode": "FvC1JDZyEQ-4QWJDzHAWPIUg155alU0-aOssMaR2HZ8"
+            },
             "InferSNOMEDCT": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -941,6 +1193,27 @@
                 "price": "0.0007500000",
                 "RegionlessRateCode": "oXcXrZofSHPEEHi5TWTkfryZNiRas0QWAKmwQ_XcvT4"
             },
+            "ICD10CMInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "PBEYNCS9RB2H55AT.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "M1sy8FdPyNq7Jsy3AR_n0UeVju4_PGm2DUpZtW7Fgns"
+            },
+            "ICD10CMInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "PBEYNCS9RB2H55AT.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "rzc-1rRDEcc2GHwt5rLdHavVpqh7DnSoDUsDIhFOwI8"
+            },
+            "ICD10CMInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "PBEYNCS9RB2H55AT.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "GY5u6n-LtUx7A3Q4v_hsRn_9yszTfoJF7jojC0dFoTE"
+            },
             "InferICD10CM": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -961,6 +1234,48 @@
                 "rateCode": "QEZY9E4SGCQ9GK4T.JRTCKXETXF.VQ39PKQRBK",
                 "price": "0.0002500000",
                 "RegionlessRateCode": "m7Uh1T4flRTFhCjyieDiXfoquS8_CvjoyzpmvTLZuXA"
+            },
+            "EntitiesDetection Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "RX3VPT9CU9FZJCFY.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0100000000",
+                "RegionlessRateCode": "pIhNFTLX5sN_vmHqUGA2D7rpT6JKjwfB_w6X1121_oY"
+            },
+            "EntitiesDetection Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "RX3VPT9CU9FZJCFY.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0050000000",
+                "RegionlessRateCode": "znnr7nWx2KsPJ3ZRKK5INSd2I3ASXDA34_-QZD6ND9A"
+            },
+            "EntitiesDetection Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "RX3VPT9CU9FZJCFY.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0010000000",
+                "RegionlessRateCode": "AFtAiSS1GoXh68fpBSHEmlyDGywwtGN1xaWE3qd2nbY"
+            },
+            "RxNormInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "VZ557PVNR4QWU7RC.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "lTsx4ar4yWRA4GFINC447acfTWWUtgr61Toa-f-z12w"
+            },
+            "RxNormInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "VZ557PVNR4QWU7RC.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "DGbBTzaRLD89cijRFsComwWxN2Bkrqju3H_sfdcd36I"
+            },
+            "RxNormInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "VZ557PVNR4QWU7RC.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "7bTSK-Xfw02pEOzBg08Ne78U9ufcX52Y0dAsLPyqVK4"
             }
         },
         "EU (London)": {
@@ -1195,6 +1510,48 @@
                 "price": "0.0002500000",
                 "RegionlessRateCode": "mo7Bi4Tol6H2QMEe8viWj8sd0cuDWWG4qQT03ZQC9uQ"
             },
+            "SNOMEDCTInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "D28REJAGMZ6AJXCV.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0075000000",
+                "RegionlessRateCode": "N7jL27_cd4dFkaliy1VPDYdBylrmBQ7XP_wIZ6LujxE"
+            },
+            "SNOMEDCTInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "D28REJAGMZ6AJXCV.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0037500000",
+                "RegionlessRateCode": "DxztC5sIU4jB97RHWJ7LEljT0nWjXidxzWhtUaTNJTk"
+            },
+            "SNOMEDCTInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "D28REJAGMZ6AJXCV.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0007500000",
+                "RegionlessRateCode": "FvC1JDZyEQ-4QWJDzHAWPIUg155alU0-aOssMaR2HZ8"
+            },
+            "EntitiesDetection Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "EHRSWR55BKJWA6FT.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0100000000",
+                "RegionlessRateCode": "pIhNFTLX5sN_vmHqUGA2D7rpT6JKjwfB_w6X1121_oY"
+            },
+            "EntitiesDetection Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "EHRSWR55BKJWA6FT.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0050000000",
+                "RegionlessRateCode": "znnr7nWx2KsPJ3ZRKK5INSd2I3ASXDA34_-QZD6ND9A"
+            },
+            "EntitiesDetection Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "EHRSWR55BKJWA6FT.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0010000000",
+                "RegionlessRateCode": "AFtAiSS1GoXh68fpBSHEmlyDGywwtGN1xaWE3qd2nbY"
+            },
             "DetectEntities": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -1237,6 +1594,27 @@
                 "price": "0.0002500000",
                 "RegionlessRateCode": "m7Uh1T4flRTFhCjyieDiXfoquS8_CvjoyzpmvTLZuXA"
             },
+            "PHIDetection Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "NREUR92FA6HFJ3W8.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0014000000",
+                "RegionlessRateCode": "LvtDkSGEWuug1iNZQb5mjkEATN4fe9GdSETWJA4vyk8"
+            },
+            "PHIDetection Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "NREUR92FA6HFJ3W8.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "eC4-78ibnGe20zwxJLnYuMcU2we0vdKMWfxWq0AZPp0"
+            },
+            "PHIDetection Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "NREUR92FA6HFJ3W8.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "_W-HSki1lACWOTnsfhRAhcN1PcDs4VHPAB1tI44iv5U"
+            },
             "DetectPHI": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -1278,6 +1656,48 @@
                 "rateCode": "RMUTECJ95XZQ7FDK.JRTCKXETXF.VQ39PKQRBK",
                 "price": "0.0007500000",
                 "RegionlessRateCode": "oXcXrZofSHPEEHi5TWTkfryZNiRas0QWAKmwQ_XcvT4"
+            },
+            "ICD10CMInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "S4ARQGS8U6CDNKNB.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "M1sy8FdPyNq7Jsy3AR_n0UeVju4_PGm2DUpZtW7Fgns"
+            },
+            "ICD10CMInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "S4ARQGS8U6CDNKNB.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "rzc-1rRDEcc2GHwt5rLdHavVpqh7DnSoDUsDIhFOwI8"
+            },
+            "ICD10CMInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "S4ARQGS8U6CDNKNB.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "GY5u6n-LtUx7A3Q4v_hsRn_9yszTfoJF7jojC0dFoTE"
+            },
+            "RxNormInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "ZHQ5JTVEZSDD3T8T.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "lTsx4ar4yWRA4GFINC447acfTWWUtgr61Toa-f-z12w"
+            },
+            "RxNormInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "ZHQ5JTVEZSDD3T8T.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "DGbBTzaRLD89cijRFsComwWxN2Bkrqju3H_sfdcd36I"
+            },
+            "RxNormInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "ZHQ5JTVEZSDD3T8T.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "7bTSK-Xfw02pEOzBg08Ne78U9ufcX52Y0dAsLPyqVK4"
             }
         },
         "US East (N. Virginia)": {
@@ -1512,6 +1932,48 @@
                 "price": "0.0002500000",
                 "RegionlessRateCode": "auf0jP7xvkMHoXv-5cfm7j1Hby_X0Zf49pSF2XLEjPU"
             },
+            "RxNormInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "64SQ7Y5FCARG6DHR.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "lTsx4ar4yWRA4GFINC447acfTWWUtgr61Toa-f-z12w"
+            },
+            "RxNormInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "64SQ7Y5FCARG6DHR.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "DGbBTzaRLD89cijRFsComwWxN2Bkrqju3H_sfdcd36I"
+            },
+            "RxNormInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "64SQ7Y5FCARG6DHR.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "7bTSK-Xfw02pEOzBg08Ne78U9ufcX52Y0dAsLPyqVK4"
+            },
+            "PHIDetection Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "BRU4GS6QN8377SE6.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0014000000",
+                "RegionlessRateCode": "LvtDkSGEWuug1iNZQb5mjkEATN4fe9GdSETWJA4vyk8"
+            },
+            "PHIDetection Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "BRU4GS6QN8377SE6.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "eC4-78ibnGe20zwxJLnYuMcU2we0vdKMWfxWq0AZPp0"
+            },
+            "PHIDetection Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "BRU4GS6QN8377SE6.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "_W-HSki1lACWOTnsfhRAhcN1PcDs4VHPAB1tI44iv5U"
+            },
             "InferICD10CM": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -1533,6 +1995,48 @@
                 "price": "0.0002500000",
                 "RegionlessRateCode": "m7Uh1T4flRTFhCjyieDiXfoquS8_CvjoyzpmvTLZuXA"
             },
+            "SNOMEDCTInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "D3YZXYDYCJWNY8AA.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0075000000",
+                "RegionlessRateCode": "N7jL27_cd4dFkaliy1VPDYdBylrmBQ7XP_wIZ6LujxE"
+            },
+            "SNOMEDCTInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "D3YZXYDYCJWNY8AA.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0037500000",
+                "RegionlessRateCode": "DxztC5sIU4jB97RHWJ7LEljT0nWjXidxzWhtUaTNJTk"
+            },
+            "SNOMEDCTInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "D3YZXYDYCJWNY8AA.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0007500000",
+                "RegionlessRateCode": "FvC1JDZyEQ-4QWJDzHAWPIUg155alU0-aOssMaR2HZ8"
+            },
+            "ICD10CMInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "J76STS5EC7H3A28Z.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "M1sy8FdPyNq7Jsy3AR_n0UeVju4_PGm2DUpZtW7Fgns"
+            },
+            "ICD10CMInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "J76STS5EC7H3A28Z.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "rzc-1rRDEcc2GHwt5rLdHavVpqh7DnSoDUsDIhFOwI8"
+            },
+            "ICD10CMInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "J76STS5EC7H3A28Z.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "GY5u6n-LtUx7A3Q4v_hsRn_9yszTfoJF7jojC0dFoTE"
+            },
             "DetectEntities": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -1553,6 +2057,27 @@
                 "rateCode": "JWGJEKPG4TTWNCDN.JRTCKXETXF.VQ39PKQRBK",
                 "price": "0.0010000000",
                 "RegionlessRateCode": "ylCZouJiJGq9OoCx72tcoWuB0bv9fixkT2QJJC0iWu0"
+            },
+            "EntitiesDetection Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "N9TD7F9XBB6CF8FN.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0100000000",
+                "RegionlessRateCode": "pIhNFTLX5sN_vmHqUGA2D7rpT6JKjwfB_w6X1121_oY"
+            },
+            "EntitiesDetection Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "N9TD7F9XBB6CF8FN.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0050000000",
+                "RegionlessRateCode": "znnr7nWx2KsPJ3ZRKK5INSd2I3ASXDA34_-QZD6ND9A"
+            },
+            "EntitiesDetection Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "N9TD7F9XBB6CF8FN.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0010000000",
+                "RegionlessRateCode": "AFtAiSS1GoXh68fpBSHEmlyDGywwtGN1xaWE3qd2nbY"
             },
             "InferSNOMEDCT": {
                 "StartingRange": "0",
@@ -1871,6 +2396,69 @@
                 "price": "0.0007500000",
                 "RegionlessRateCode": "oXcXrZofSHPEEHi5TWTkfryZNiRas0QWAKmwQ_XcvT4"
             },
+            "PHIDetection Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "KNPAPN9DCFPDCVS2.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0014000000",
+                "RegionlessRateCode": "LvtDkSGEWuug1iNZQb5mjkEATN4fe9GdSETWJA4vyk8"
+            },
+            "PHIDetection Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "KNPAPN9DCFPDCVS2.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "eC4-78ibnGe20zwxJLnYuMcU2we0vdKMWfxWq0AZPp0"
+            },
+            "PHIDetection Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "KNPAPN9DCFPDCVS2.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "_W-HSki1lACWOTnsfhRAhcN1PcDs4VHPAB1tI44iv5U"
+            },
+            "SNOMEDCTInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "KYUNARUQPNQB3AQF.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0075000000",
+                "RegionlessRateCode": "N7jL27_cd4dFkaliy1VPDYdBylrmBQ7XP_wIZ6LujxE"
+            },
+            "SNOMEDCTInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "KYUNARUQPNQB3AQF.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0037500000",
+                "RegionlessRateCode": "DxztC5sIU4jB97RHWJ7LEljT0nWjXidxzWhtUaTNJTk"
+            },
+            "SNOMEDCTInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "KYUNARUQPNQB3AQF.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0007500000",
+                "RegionlessRateCode": "FvC1JDZyEQ-4QWJDzHAWPIUg155alU0-aOssMaR2HZ8"
+            },
+            "RxNormInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "RNY2WG4BVMAMPDDJ.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "lTsx4ar4yWRA4GFINC447acfTWWUtgr61Toa-f-z12w"
+            },
+            "RxNormInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "RNY2WG4BVMAMPDDJ.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "DGbBTzaRLD89cijRFsComwWxN2Bkrqju3H_sfdcd36I"
+            },
+            "RxNormInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "RNY2WG4BVMAMPDDJ.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "7bTSK-Xfw02pEOzBg08Ne78U9ufcX52Y0dAsLPyqVK4"
+            },
             "DetectEntities": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -1891,6 +2479,48 @@
                 "rateCode": "SRDVJQADXXCXWMFK.JRTCKXETXF.VQ39PKQRBK",
                 "price": "0.0010000000",
                 "RegionlessRateCode": "ylCZouJiJGq9OoCx72tcoWuB0bv9fixkT2QJJC0iWu0"
+            },
+            "ICD10CMInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "TUUA727Z224HY9ZU.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "M1sy8FdPyNq7Jsy3AR_n0UeVju4_PGm2DUpZtW7Fgns"
+            },
+            "ICD10CMInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "TUUA727Z224HY9ZU.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "rzc-1rRDEcc2GHwt5rLdHavVpqh7DnSoDUsDIhFOwI8"
+            },
+            "ICD10CMInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "TUUA727Z224HY9ZU.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "GY5u6n-LtUx7A3Q4v_hsRn_9yszTfoJF7jojC0dFoTE"
+            },
+            "EntitiesDetection Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "ZCZUY7D8R9SHEB2S.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0100000000",
+                "RegionlessRateCode": "pIhNFTLX5sN_vmHqUGA2D7rpT6JKjwfB_w6X1121_oY"
+            },
+            "EntitiesDetection Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "ZCZUY7D8R9SHEB2S.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0050000000",
+                "RegionlessRateCode": "znnr7nWx2KsPJ3ZRKK5INSd2I3ASXDA34_-QZD6ND9A"
+            },
+            "EntitiesDetection Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "ZCZUY7D8R9SHEB2S.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0010000000",
+                "RegionlessRateCode": "AFtAiSS1GoXh68fpBSHEmlyDGywwtGN1xaWE3qd2nbY"
             },
             "InferRxNorm": {
                 "StartingRange": "0",
@@ -2146,6 +2776,27 @@
                 "price": "0.0002500000",
                 "RegionlessRateCode": "m7Uh1T4flRTFhCjyieDiXfoquS8_CvjoyzpmvTLZuXA"
             },
+            "RxNormInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "8FVQQZFTF5CB5ENV.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "lTsx4ar4yWRA4GFINC447acfTWWUtgr61Toa-f-z12w"
+            },
+            "RxNormInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "8FVQQZFTF5CB5ENV.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "DGbBTzaRLD89cijRFsComwWxN2Bkrqju3H_sfdcd36I"
+            },
+            "RxNormInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "8FVQQZFTF5CB5ENV.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "7bTSK-Xfw02pEOzBg08Ne78U9ufcX52Y0dAsLPyqVK4"
+            },
             "DetectEntities": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -2187,6 +2838,90 @@
                 "rateCode": "GC68MX2J9ZKQYNJ6.JRTCKXETXF.VQ39PKQRBK",
                 "price": "0.0002500000",
                 "RegionlessRateCode": "auf0jP7xvkMHoXv-5cfm7j1Hby_X0Zf49pSF2XLEjPU"
+            },
+            "ICD10CMInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "P2R5DRHDWFB8RBM7.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "M1sy8FdPyNq7Jsy3AR_n0UeVju4_PGm2DUpZtW7Fgns"
+            },
+            "ICD10CMInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "P2R5DRHDWFB8RBM7.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "rzc-1rRDEcc2GHwt5rLdHavVpqh7DnSoDUsDIhFOwI8"
+            },
+            "ICD10CMInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "P2R5DRHDWFB8RBM7.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "GY5u6n-LtUx7A3Q4v_hsRn_9yszTfoJF7jojC0dFoTE"
+            },
+            "PHIDetection Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "Q7HUBRFQ5VA58548.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0014000000",
+                "RegionlessRateCode": "LvtDkSGEWuug1iNZQb5mjkEATN4fe9GdSETWJA4vyk8"
+            },
+            "PHIDetection Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "Q7HUBRFQ5VA58548.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "eC4-78ibnGe20zwxJLnYuMcU2we0vdKMWfxWq0AZPp0"
+            },
+            "PHIDetection Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "Q7HUBRFQ5VA58548.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "_W-HSki1lACWOTnsfhRAhcN1PcDs4VHPAB1tI44iv5U"
+            },
+            "SNOMEDCTInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "R8U625ZUPE8AZVP7.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0075000000",
+                "RegionlessRateCode": "N7jL27_cd4dFkaliy1VPDYdBylrmBQ7XP_wIZ6LujxE"
+            },
+            "SNOMEDCTInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "R8U625ZUPE8AZVP7.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0037500000",
+                "RegionlessRateCode": "DxztC5sIU4jB97RHWJ7LEljT0nWjXidxzWhtUaTNJTk"
+            },
+            "SNOMEDCTInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "R8U625ZUPE8AZVP7.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0007500000",
+                "RegionlessRateCode": "FvC1JDZyEQ-4QWJDzHAWPIUg155alU0-aOssMaR2HZ8"
+            },
+            "EntitiesDetection Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "URFASHA7N43TZBJ6.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0100000000",
+                "RegionlessRateCode": "pIhNFTLX5sN_vmHqUGA2D7rpT6JKjwfB_w6X1121_oY"
+            },
+            "EntitiesDetection Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "URFASHA7N43TZBJ6.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0050000000",
+                "RegionlessRateCode": "znnr7nWx2KsPJ3ZRKK5INSd2I3ASXDA34_-QZD6ND9A"
+            },
+            "EntitiesDetection Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "URFASHA7N43TZBJ6.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0010000000",
+                "RegionlessRateCode": "AFtAiSS1GoXh68fpBSHEmlyDGywwtGN1xaWE3qd2nbY"
             },
             "InferRxNorm": {
                 "StartingRange": "0",
@@ -2463,6 +3198,27 @@
                 "price": "0.0002500000",
                 "RegionlessRateCode": "auf0jP7xvkMHoXv-5cfm7j1Hby_X0Zf49pSF2XLEjPU"
             },
+            "PHIDetection Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "383Q569A38AWN9AV.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0014000000",
+                "RegionlessRateCode": "LvtDkSGEWuug1iNZQb5mjkEATN4fe9GdSETWJA4vyk8"
+            },
+            "PHIDetection Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "383Q569A38AWN9AV.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "eC4-78ibnGe20zwxJLnYuMcU2we0vdKMWfxWq0AZPp0"
+            },
+            "PHIDetection Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "383Q569A38AWN9AV.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "_W-HSki1lACWOTnsfhRAhcN1PcDs4VHPAB1tI44iv5U"
+            },
             "InferRxNorm": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -2505,6 +3261,27 @@
                 "price": "0.0010000000",
                 "RegionlessRateCode": "ylCZouJiJGq9OoCx72tcoWuB0bv9fixkT2QJJC0iWu0"
             },
+            "RxNormInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "BB4GK6Y2ZXEJKF6T.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "lTsx4ar4yWRA4GFINC447acfTWWUtgr61Toa-f-z12w"
+            },
+            "RxNormInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "BB4GK6Y2ZXEJKF6T.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "DGbBTzaRLD89cijRFsComwWxN2Bkrqju3H_sfdcd36I"
+            },
+            "RxNormInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "BB4GK6Y2ZXEJKF6T.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "7bTSK-Xfw02pEOzBg08Ne78U9ufcX52Y0dAsLPyqVK4"
+            },
             "InferICD10CM": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -2526,6 +3303,48 @@
                 "price": "0.0002500000",
                 "RegionlessRateCode": "m7Uh1T4flRTFhCjyieDiXfoquS8_CvjoyzpmvTLZuXA"
             },
+            "EntitiesDetection Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "H9SNPM8M7HXZN3TH.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0100000000",
+                "RegionlessRateCode": "pIhNFTLX5sN_vmHqUGA2D7rpT6JKjwfB_w6X1121_oY"
+            },
+            "EntitiesDetection Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "H9SNPM8M7HXZN3TH.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0050000000",
+                "RegionlessRateCode": "znnr7nWx2KsPJ3ZRKK5INSd2I3ASXDA34_-QZD6ND9A"
+            },
+            "EntitiesDetection Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "H9SNPM8M7HXZN3TH.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0010000000",
+                "RegionlessRateCode": "AFtAiSS1GoXh68fpBSHEmlyDGywwtGN1xaWE3qd2nbY"
+            },
+            "SNOMEDCTInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "HQT7Q334KHNHY6NW.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0075000000",
+                "RegionlessRateCode": "N7jL27_cd4dFkaliy1VPDYdBylrmBQ7XP_wIZ6LujxE"
+            },
+            "SNOMEDCTInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "HQT7Q334KHNHY6NW.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0037500000",
+                "RegionlessRateCode": "DxztC5sIU4jB97RHWJ7LEljT0nWjXidxzWhtUaTNJTk"
+            },
+            "SNOMEDCTInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "HQT7Q334KHNHY6NW.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0007500000",
+                "RegionlessRateCode": "FvC1JDZyEQ-4QWJDzHAWPIUg155alU0-aOssMaR2HZ8"
+            },
             "InferSNOMEDCT": {
                 "StartingRange": "0",
                 "EndingRange": "1000000",
@@ -2546,6 +3365,27 @@
                 "rateCode": "Q963FUKUNZWRBD2E.JRTCKXETXF.VQ39PKQRBK",
                 "price": "0.0007500000",
                 "RegionlessRateCode": "oXcXrZofSHPEEHi5TWTkfryZNiRas0QWAKmwQ_XcvT4"
+            },
+            "ICD10CMInference Batching": {
+                "StartingRange": "0",
+                "EndingRange": "1000000",
+                "rateCode": "XE2DXV92Z22M7VGK.JRTCKXETXF.SB2VSFF4TP",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "M1sy8FdPyNq7Jsy3AR_n0UeVju4_PGm2DUpZtW7Fgns"
+            },
+            "ICD10CMInference Batching Tier2": {
+                "StartingRange": "1000000",
+                "EndingRange": "2000000",
+                "rateCode": "XE2DXV92Z22M7VGK.JRTCKXETXF.45HZTGWUT8",
+                "price": "0.0005000000",
+                "RegionlessRateCode": "rzc-1rRDEcc2GHwt5rLdHavVpqh7DnSoDUsDIhFOwI8"
+            },
+            "ICD10CMInference Batching Tier3": {
+                "StartingRange": "2000000",
+                "EndingRange": "Inf",
+                "rateCode": "XE2DXV92Z22M7VGK.JRTCKXETXF.VQ39PKQRBK",
+                "price": "0.0002500000",
+                "RegionlessRateCode": "GY5u6n-LtUx7A3Q4v_hsRn_9yszTfoJF7jojC0dFoTE"
             }
         }
     }

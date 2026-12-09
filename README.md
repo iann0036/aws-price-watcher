@@ -1,3 +1,25 @@
+## 2026-12-09 09:29
+
+**Modified services:**
+
+- [comprehendmedical](processed/comprehendmedical.json)
+  - Billing metric added: ICD10CMInference Batching 💡
+  - Billing metric added: ICD10CMInference Batching Tier2 💡
+  - Billing metric added: ICD10CMInference Batching Tier3 💡
+  - Billing metric added: PHIDetection Batching 💡
+  - Billing metric added: PHIDetection Batching Tier2 💡
+  - Billing metric added: PHIDetection Batching Tier3 💡
+  - Billing metric added: EntitiesDetection Batching 💡
+  - Billing metric added: EntitiesDetection Batching Tier2 💡
+  - Billing metric added: EntitiesDetection Batching Tier3 💡
+  - Billing metric added: RxNormInference Batching 💡
+  - Billing metric added: RxNormInference Batching Tier2 💡
+  - Billing metric added: RxNormInference Batching Tier3 💡
+  - Billing metric added: SNOMEDCTInference Batching 💡
+  - Billing metric added: SNOMEDCTInference Batching Tier2 💡
+  - Billing metric added: SNOMEDCTInference Batching Tier3 💡
+
+
 ## 2026-12-08 22:22
 
 **Modified services:**
