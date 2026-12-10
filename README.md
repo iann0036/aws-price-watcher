@@ -1,3 +1,41 @@
+## 2026-12-10 18:29
+
+**Modified services:**
+
+- [rds-aurora-ondemand](processed/rds-aurora-ondemand.json)
+  - Billing metric added: [Database Instance Aurora PostgreSQL No license required Memory optimized R6id Single-AZ current-] 💡
+
+- [rds-db2-ondemand](processed/rds-db2-ondemand.json)
+  - Billing metric removed: Database Instance Db2 Marketplace db m7i.8xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Bring your own license db t3.xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Bring your own license db r7i.2xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Marketplace db m7i.4xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Bring your own license db t3.large Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Marketplace db r7i.2xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Bring your own license db m7i.large Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Marketplace db t3.small Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Marketplace db m7i.2xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Marketplace db m7i.large Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Marketplace db r7i.large Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Bring your own license db m7i.2xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Marketplace db r7i.4xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Marketplace db t3.medium Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Bring your own license db t3.medium Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Bring your own license db r7i.xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Bring your own license db m7i.xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Bring your own license db m7i.8xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Bring your own license db m7i.4xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Marketplace db r7i.xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Marketplace db t3.xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Bring your own license db r7i.4xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Bring your own license db t3.small Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Bring your own license db t3.2xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Bring your own license db r7i.large Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Marketplace db m7i.xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Marketplace db t3.2xlarge Single-AZ current- 💥
+  - Billing metric removed: Database Instance Db2 Marketplace db t3.large Single-AZ current- 💥
+
+
 ## 2026-12-10 11:26
 
 **Modified services:**
