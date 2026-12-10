@@ -1,3 +1,36 @@
+## 2026-12-10 11:26
+
+**Modified services:**
+
+- [rds-oracle-ondemand](processed/rds-oracle-ondemand.json)
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db m8i.24xlarge General purpose Multi-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db r8i.8xlarge Memory optimized Multi-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db r8i.12xlarge Memory optimized Multi-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db r8i.8xlarge Memory optimized Single-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db r8i.48xlarge Memory optimized Single-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db r8i.16xlarge Memory optimized Single-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db m8i.8xlarge General purpose Multi-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Enterprise Bring your own license db m8i.96xlarge General purpose Single-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db m8i.32xlarge General purpose Multi-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db m8i.48xlarge General purpose Single-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db m8i.48xlarge General purpose Multi-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db r8i.32xlarge Memory optimized Single-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db m8i.12xlarge General purpose Multi-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db m8i.16xlarge General purpose Single-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db r8i.16xlarge Memory optimized Multi-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db m8i.16xlarge General purpose Multi-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db r8i.32xlarge Memory optimized Multi-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db m8i.8xlarge General purpose Single-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db r8i.24xlarge Memory optimized Single-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Enterprise Bring your own license db m8i.96xlarge General purpose Multi-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db m8i.12xlarge General purpose Single-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db m8i.24xlarge General purpose Single-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db m8i.32xlarge General purpose Single-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db r8i.48xlarge Memory optimized Multi-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db r8i.12xlarge Memory optimized Single-AZ Current Generation 💥
+  - Billing metric removed: Database Instance Oracle Standard Two Bring your own license db r8i.24xlarge Memory optimized Multi-AZ Current Generation 💥
+
+
 ## 2026-12-09 09:29
 
 **Modified services:**
