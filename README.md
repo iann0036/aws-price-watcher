@@ -1,3 +1,15 @@
+## 2026-12-11 00:46
+
+**Modified services:**
+
+- [datatransfer](processed/datatransfer.json)
+  - Billing metric added: DataTransfer InterRegion Outbound to South America Chile 💡
+  - Billing metric added: [DataTransfer InterRegion Outbound] DataTransfer InterRegion Outbound to South America Chile;Cloudfrontless DataTransfer InterRegion Outbound to South America Chile;Cloudfrontless DataTransfer InterRegion Outbound to South America Chile No Wavelength;Backup DataTransfer InterRegion Outbound to South America Chile;RDS DataTransfer InterRegion Outbound to South America Chile 💡
+  - Billing metric added: [DataTransfer InterRegion Outbound] DataTransfer InterRegion Outbound to South America Chile;Cloudfrontless DataTransfer InterRegion Outbound to South America Chile;Cloudfrontless DataTransfer InterRegion Outbound to South America Chile No Wavelength;Backup DataTransfer InterRegion Outbound to South America Chile;FSX DataTransfer InterRegion Outbound to South America Chile;RDS DataTransfer InterRegion Outbound to South America Chile;DirectoryService DataTransfer InterRegion Outbound to South America Chile 💡
+  - Billing metric added: [DataTransfer InterRegion Outbound] DataTransfer InterRegion Outbound to South America Chile;Cloudfrontless DataTransfer InterRegion Outbound to South America Chile;Cloudfrontless DataTransfer InterRegion Outbound to South America Chile No Wavelength;Backup DataTransfer InterRegion Outbound to South America Chile;FSX DataTransfer InterRegion Outbound to South America Chile;RDS DataTransfer InterRegion Outbound to South America Chile 💡
+  - Billing metric added: [DataTransfer InterRegion Outbound] DataTransfer InterRegion Outbound to South America Chile;Cloudfrontless DataTransfer InterRegion Outbound to South America Chile;Cloudfrontless DataTransfer InterRegion Outbound to South America Chile No Wavelength;Backup DataTransfer InterRegion Outbound to South America Chile;RDS DataTransfer InterRegion Outbound to South America Chile;DirectoryService DataTransfer InterRegion Outbound to South America Chile 💡
+
+
 ## 2026-12-10 18:29
 
 **Modified services:**
