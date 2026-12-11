@@ -1,3 +1,11 @@
+## 2026-12-11 21:23
+
+**Modified services:**
+
+- [omics](processed/omics.json)
+  - Billing metric added: [Compute Accelerated Computing Type per Instance-hrs] 💡
+
+
 ## 2026-12-11 00:46
 
 **Modified services:**
