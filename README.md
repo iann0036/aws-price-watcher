@@ -1,3 +1,11 @@
+## 2026-12-14 11:26
+
+**Modified services:**
+
+- [rds-oracle-ondemand](processed/rds-oracle-ondemand.json)
+  - Billing metric removed: Database Instance Oracle Enterprise Bring your own license db m8i.96xlarge Single-AZ current- 💥
+
+
 ## 2026-12-11 21:23
 
 **Modified services:**
