@@ -1,3 +1,17 @@
+## 2026-12-14 17:24
+
+**Modified services:**
+
+- [vpc](processed/vpc.json)
+  - Price decreased: Charge for per GB data processed by AWS Transit Gateway for Multicast receivers per GigaBytes South America (Chile)  **$0.02** → **$0.02** 💸
+  - Price decreased: Charge for per GB data processed by AWS Transit Gateway for Multicast receivers per GB South America (Chile)  **$0.02** → **$0.02** 💸
+  - Price decreased: Charge for per GB data processed by AWS Transit Gateways for Site to-Site VPN Concentrator attachments per GigaBytes South America (Chile)  **$0.02** → **$0.02** 💸
+  - Price decreased: Charge for per GB data processed by AWS Transit Gateways for VPC attachments per GigaBytes South America (Chile)  **$0.02** → **$0.02** 💸
+  - Price decreased: Charge for per GB data processed by AWS Transit Gateways for AWS Direct Connect Gateway attachments per GigaBytes South America (Chile)  **$0.02** → **$0.02** 💸
+  - Price decreased: Charge for per GB data processed by AWS Transit Gateways for Site to-Site VPN attachments per GigaBytes South America (Chile)  **$0.02** → **$0.02** 💸
+  - Price decreased: Charge per GB data processed by AWS Transit Gateway for Multicast receivers per GigaBytes South America (Chile)  **$0.02** → **$0.02** 💸
+
+
 ## 2026-12-14 11:26
 
 **Modified services:**
