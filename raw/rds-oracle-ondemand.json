@@ -2,9 +2,9 @@
     "manifest": {
         "serviceId": "rds",
         "accessType": "publish",
-        "esIndex": "plc-rds-usd-20261215220740",
-        "hawkFilePublicationDate": "2026-12-15T22:07:40Z",
-        "ETLIngestionTriggerDate": "2026-12-15T22:07:40Z",
+        "esIndex": "plc-rds-usd-20261215223155",
+        "hawkFilePublicationDate": "2026-12-15T22:31:55Z",
+        "ETLIngestionTriggerDate": "2026-12-15T22:31:55Z",
         "currencyCode": "USD",
         "source": "rds-oracle-ondemand",
         "isMapped": "true"
@@ -1489,6 +1489,636 @@
         ]
     },
     "regions": {
+        "Vietnam (Hanoi)": {
+            "3ghSQLUB2D080wQGLtoKlpchmXzp4DDW0z8bQyX6Kvo": {
+                "rateCode": "8QNWSZPT89BM398M.JRTCKXETXF.6YS6EN2CT7",
+                "price": "1.9760000000",
+                "RegionlessRateCode": "3ghSQLUB2D080wQGLtoKlpchmXzp4DDW0z8bQyX6Kvo",
+                "Instance Type": "db.m7i.4xlarge",
+                "Memory": "64 GiB",
+                "vCPU": "16",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "4pUEzexFkOxlNIfcYaHg_mZfExE37G10EQz6Gm-me18": {
+                "rateCode": "JYGMXES8UG4MBNG9.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.3000000000",
+                "RegionlessRateCode": "4pUEzexFkOxlNIfcYaHg_mZfExE37G10EQz6Gm-me18",
+                "Instance Type": "db.r7i.large",
+                "Memory": "16 GiB",
+                "vCPU": "2",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "64xKO4f83iqNA9oVy8_Az72Oqv8mFhq6XDrnXg0z6XM": {
+                "rateCode": "W74UAXN5RKF6KHBA.JRTCKXETXF.6YS6EN2CT7",
+                "price": "7.2000000000",
+                "RegionlessRateCode": "64xKO4f83iqNA9oVy8_Az72Oqv8mFhq6XDrnXg0z6XM",
+                "Instance Type": "db.r7i.12xlarge",
+                "Memory": "384 GiB",
+                "vCPU": "48",
+                "Network Performance": "18.75 Gbps"
+            },
+            "8M4K7ct0zMkhcAtz1w78IxzQHnIj8g-F-N3CQYyVhZ4": {
+                "rateCode": "BJ7HNVSP3CTE3EEA.JRTCKXETXF.6YS6EN2CT7",
+                "price": "2.4000000000",
+                "RegionlessRateCode": "8M4K7ct0zMkhcAtz1w78IxzQHnIj8g-F-N3CQYyVhZ4",
+                "Instance Type": "db.r7i.4xlarge",
+                "Memory": "128 GiB",
+                "vCPU": "16",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "AUjnLczyirt8CKAdg3Le4U2tSYkT3_cTja_SwX-WqP0": {
+                "rateCode": "QB3R7QR39PJBS3B3.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.2470000000",
+                "RegionlessRateCode": "AUjnLczyirt8CKAdg3Le4U2tSYkT3_cTja_SwX-WqP0",
+                "Instance Type": "db.m7i.large",
+                "Memory": "8 GiB",
+                "vCPU": "2",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "B7ulxcLPwThpLSyPK2-p7tWz8tfo8VT7iq3VyedyPQE": {
+                "rateCode": "NN49MWMAZWHXU3ZE.JRTCKXETXF.6YS6EN2CT7",
+                "price": "9.6000000000",
+                "RegionlessRateCode": "B7ulxcLPwThpLSyPK2-p7tWz8tfo8VT7iq3VyedyPQE",
+                "Instance Type": "db.r7i.16xlarge",
+                "Memory": "512 GiB",
+                "vCPU": "64",
+                "Network Performance": "25 Gbps"
+            },
+            "Cm7juZicyWJy0zW0-8Y2E-f6qP1T98NNFTYTpFRVVso": {
+                "rateCode": "KX3XYCCB9DB2AWY6.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.4940000000",
+                "RegionlessRateCode": "Cm7juZicyWJy0zW0-8Y2E-f6qP1T98NNFTYTpFRVVso",
+                "Instance Type": "db.m7i.xlarge",
+                "Memory": "16 GiB",
+                "vCPU": "4",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "EhPkIcWOOK0iUCE7J-6kaHTRuYgOk1TpbuOL1KPKccc": {
+                "rateCode": "KAXXKGQAKEX2G6XK.JRTCKXETXF.6YS6EN2CT7",
+                "price": "14.4000000000",
+                "RegionlessRateCode": "EhPkIcWOOK0iUCE7J-6kaHTRuYgOk1TpbuOL1KPKccc",
+                "Instance Type": "db.r7i.24xlarge",
+                "Memory": "768 GiB",
+                "vCPU": "96",
+                "Network Performance": "37.5 Gbps"
+            },
+            "IS-fOnZv5iH6d_dD4id0GNApqpvL0JCaNH2buXaGfos": {
+                "rateCode": "XDNS86FCMP8BHTAQ.JRTCKXETXF.6YS6EN2CT7",
+                "price": "4.8000000000",
+                "RegionlessRateCode": "IS-fOnZv5iH6d_dD4id0GNApqpvL0JCaNH2buXaGfos",
+                "Instance Type": "db.r7i.8xlarge",
+                "Memory": "256 GiB",
+                "vCPU": "32",
+                "Network Performance": "12.5 Gbps"
+            },
+            "Kv-dDn1bvEmCsMHHWh9ffx4HHWMR-oK5ERl_HLPa8rU": {
+                "rateCode": "S3F8BJBRG5RDWS8Y.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.9880000000",
+                "RegionlessRateCode": "Kv-dDn1bvEmCsMHHWh9ffx4HHWMR-oK5ERl_HLPa8rU",
+                "Instance Type": "db.m7i.2xlarge",
+                "Memory": "32 GiB",
+                "vCPU": "8",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "MGwVamWw4TiEmyjouS07T1fSOrbfBnn1OhRDqrYczi0": {
+                "rateCode": "4S3DKEZRQUW42448.JRTCKXETXF.6YS6EN2CT7",
+                "price": "2.4000000000",
+                "RegionlessRateCode": "MGwVamWw4TiEmyjouS07T1fSOrbfBnn1OhRDqrYczi0",
+                "Instance Type": "db.r7i.4xlarge",
+                "Memory": "128 GiB",
+                "vCPU": "16",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "N7cDmzGJmybwNFTPMateQPzVk-UDIdFBzcPZ2cz6Fqw": {
+                "rateCode": "8D3P7F68TE5G6M8K.JRTCKXETXF.6YS6EN2CT7",
+                "price": "23.7120000000",
+                "RegionlessRateCode": "N7cDmzGJmybwNFTPMateQPzVk-UDIdFBzcPZ2cz6Fqw",
+                "Instance Type": "db.m7i.48xlarge",
+                "Memory": "768 GiB",
+                "vCPU": "192",
+                "Network Performance": "50 Gbps"
+            },
+            "TUIPifmd1JMvpgUNy5VNiMm8yb2ITgdFyDsMa9iSLbs": {
+                "rateCode": "QTWHMWPYG64ZAM2J.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.6000000000",
+                "RegionlessRateCode": "TUIPifmd1JMvpgUNy5VNiMm8yb2ITgdFyDsMa9iSLbs",
+                "Instance Type": "db.r7i.xlarge",
+                "Memory": "32 GiB",
+                "vCPU": "4",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "UecZQ8t6_ziqhUKKjIbx1o6htQVquYdlvGVHcPHk0bk": {
+                "rateCode": "QKRYMZW2982QUXUQ.JRTCKXETXF.6YS6EN2CT7",
+                "price": "3.9520000000",
+                "RegionlessRateCode": "UecZQ8t6_ziqhUKKjIbx1o6htQVquYdlvGVHcPHk0bk",
+                "Instance Type": "db.m7i.8xlarge",
+                "Memory": "128 GiB",
+                "vCPU": "32",
+                "Network Performance": "12.5 Gbps"
+            },
+            "WnYcp0zSDOW9DqiKOCBwcFHaaR9VNs2QBTfL2OQxrwQ": {
+                "rateCode": "SN4B29E8FWEB7EGC.JRTCKXETXF.6YS6EN2CT7",
+                "price": "28.8000000000",
+                "RegionlessRateCode": "WnYcp0zSDOW9DqiKOCBwcFHaaR9VNs2QBTfL2OQxrwQ",
+                "Instance Type": "db.r7i.48xlarge",
+                "Memory": "1536 GiB",
+                "vCPU": "192",
+                "Network Performance": "50 Gbps"
+            },
+            "aEG88Uq49IMoDE5IaOP5dH65ok4qh0s0dymzOd4W_sE": {
+                "rateCode": "G9EDJ8VHZWDQY29H.JRTCKXETXF.6YS6EN2CT7",
+                "price": "7.9040000000",
+                "RegionlessRateCode": "aEG88Uq49IMoDE5IaOP5dH65ok4qh0s0dymzOd4W_sE",
+                "Instance Type": "db.m7i.16xlarge",
+                "Memory": "256 GiB",
+                "vCPU": "64",
+                "Network Performance": "25 Gbps"
+            },
+            "eM4iL6Gkf7ir7nqWDtS9NEpODIQIEykFQXfRTNnfDQ4": {
+                "rateCode": "JTPJZ8JNBJHN894M.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.3000000000",
+                "RegionlessRateCode": "eM4iL6Gkf7ir7nqWDtS9NEpODIQIEykFQXfRTNnfDQ4",
+                "Instance Type": "db.r7i.large",
+                "Memory": "16 GiB",
+                "vCPU": "2",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "eSCMHH6ftKgJD9RG7m24M_U4yzaKCnDXmwO998BKsPY": {
+                "rateCode": "UQJRY7WKVU2S8B3A.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.2470000000",
+                "RegionlessRateCode": "eSCMHH6ftKgJD9RG7m24M_U4yzaKCnDXmwO998BKsPY",
+                "Instance Type": "db.m7i.large",
+                "Memory": "8 GiB",
+                "vCPU": "2",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "kFaRuhHrVBSsY8lI442uRkpN7mZMZJ_9SXphWKAbspI": {
+                "rateCode": "EMU3VYUD3EC25STK.JRTCKXETXF.6YS6EN2CT7",
+                "price": "1.9760000000",
+                "RegionlessRateCode": "kFaRuhHrVBSsY8lI442uRkpN7mZMZJ_9SXphWKAbspI",
+                "Instance Type": "db.m7i.4xlarge",
+                "Memory": "64 GiB",
+                "vCPU": "16",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "l0QC_GOeSkIyRKCidIlBTc46yYsAiADFnmk9GLDRaG0": {
+                "rateCode": "M8B269F8HFFBAYJ2.JRTCKXETXF.6YS6EN2CT7",
+                "price": "1.2000000000",
+                "RegionlessRateCode": "l0QC_GOeSkIyRKCidIlBTc46yYsAiADFnmk9GLDRaG0",
+                "Instance Type": "db.r7i.2xlarge",
+                "Memory": "64 GiB",
+                "vCPU": "8",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "n1JZdwwAt2a3UbczGzT8weGOib3WcpnXgS0M7IH98V8": {
+                "rateCode": "9B9XS4QQVUNQZY3Y.JRTCKXETXF.6YS6EN2CT7",
+                "price": "5.9280000000",
+                "RegionlessRateCode": "n1JZdwwAt2a3UbczGzT8weGOib3WcpnXgS0M7IH98V8",
+                "Instance Type": "db.m7i.12xlarge",
+                "Memory": "192 GiB",
+                "vCPU": "48",
+                "Network Performance": "18.75 Gbps"
+            },
+            "rKbyqsfi3Q_im2G5myobEKbYeNaY8_AUjELZATd8hTQ": {
+                "rateCode": "4FXBUUUGBTRGNRSF.JRTCKXETXF.6YS6EN2CT7",
+                "price": "11.8560000000",
+                "RegionlessRateCode": "rKbyqsfi3Q_im2G5myobEKbYeNaY8_AUjELZATd8hTQ",
+                "Instance Type": "db.m7i.24xlarge",
+                "Memory": "384 GiB",
+                "vCPU": "96",
+                "Network Performance": "37.5 Gbps"
+            },
+            "twSEXKnnAO3A1j8apXofitzEqQ4dvTgkJhJrHAR8FbA": {
+                "rateCode": "M464JAQMHHTJUEBA.JRTCKXETXF.6YS6EN2CT7",
+                "price": "1.2000000000",
+                "RegionlessRateCode": "twSEXKnnAO3A1j8apXofitzEqQ4dvTgkJhJrHAR8FbA",
+                "Instance Type": "db.r7i.2xlarge",
+                "Memory": "64 GiB",
+                "vCPU": "8",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "uny71biFKrA0mtM75tmYl1iK6s0NAsuR2QTjhacF-do": {
+                "rateCode": "W6SRU7V2TSTBCR8J.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.4940000000",
+                "RegionlessRateCode": "uny71biFKrA0mtM75tmYl1iK6s0NAsuR2QTjhacF-do",
+                "Instance Type": "db.m7i.xlarge",
+                "Memory": "16 GiB",
+                "vCPU": "4",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "y4bELpot0-hz8ZYo27bptzVP21LLWkreI6WwI1FCZ3w": {
+                "rateCode": "S3ATRC3M9CHMCWNT.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.6000000000",
+                "RegionlessRateCode": "y4bELpot0-hz8ZYo27bptzVP21LLWkreI6WwI1FCZ3w",
+                "Instance Type": "db.r7i.xlarge",
+                "Memory": "32 GiB",
+                "vCPU": "4",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "yOf0RI6tA3-1eiq-s8_47ktfoCWzjOxgH5gzv7Hpcbg": {
+                "rateCode": "F53468M7KJHJCYPR.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.9880000000",
+                "RegionlessRateCode": "yOf0RI6tA3-1eiq-s8_47ktfoCWzjOxgH5gzv7Hpcbg",
+                "Instance Type": "db.m7i.2xlarge",
+                "Memory": "32 GiB",
+                "vCPU": "8",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Ax4Mmj7cG_lBB8THQoXtGkZlkFmWjZy0R4R3UNOG-y0 V1": {
+                "rateCode": "NGVS5NFQKRCJVJTX.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1540000000",
+                "RegionlessRateCode": "Ax4Mmj7cG_lBB8THQoXtGkZlkFmWjZy0R4R3UNOG-y0"
+            },
+            "BRpvVDmL7k2hhwenfWtn7UcnrIQDDz9yudNcbVgjsew V1": {
+                "rateCode": "9YAKXVGRFDCPMHQY.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.0340000000",
+                "RegionlessRateCode": "BRpvVDmL7k2hhwenfWtn7UcnrIQDDz9yudNcbVgjsew"
+            },
+            "EYvfR3bgPy9tSWjDHLIdnMhmrz2EQYTuZvrfGQYPQDs V1": {
+                "rateCode": "SDY63QGZYNDZ8G3P.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.0340000000",
+                "RegionlessRateCode": "EYvfR3bgPy9tSWjDHLIdnMhmrz2EQYTuZvrfGQYPQDs"
+            },
+            "EZU5WaDo3pWn3kKVGybXKZB0kEYx90Wrd3pm_DR61Ew V1": {
+                "rateCode": "HPVAQ78TQSRTRDW4.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1930000000",
+                "RegionlessRateCode": "EZU5WaDo3pWn3kKVGybXKZB0kEYx90Wrd3pm_DR61Ew"
+            },
+            "HYVXnBXtM-Ve4EZsppfPH0LpLwAZCiuFdvZ4o1qrJKU V1": {
+                "rateCode": "W2M4MC6Q73W343E8.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1340000000",
+                "RegionlessRateCode": "HYVXnBXtM-Ve4EZsppfPH0LpLwAZCiuFdvZ4o1qrJKU"
+            },
+            "KDKFX_EgRDmPgG2Cw7o8aHZXCXseAyiNZ5GoAgjWApk V1": {
+                "rateCode": "QFSF2ARJ8XBJ5AUW.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1930000000",
+                "RegionlessRateCode": "KDKFX_EgRDmPgG2Cw7o8aHZXCXseAyiNZ5GoAgjWApk"
+            },
+            "P-Hb5kjCRZYPWAFFev6aA1KsNj9t-eaLhm-C31mtxZo V1": {
+                "rateCode": "S8FAUAB4QQBQW232.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1540000000",
+                "RegionlessRateCode": "P-Hb5kjCRZYPWAFFev6aA1KsNj9t-eaLhm-C31mtxZo"
+            },
+            "QowoZ1pz57V_Pe4lRFhXpkE4HuUhMbUKF_Z6uM5sX78 V1": {
+                "rateCode": "TET9VYECB3GNC6SU.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1930000000",
+                "RegionlessRateCode": "QowoZ1pz57V_Pe4lRFhXpkE4HuUhMbUKF_Z6uM5sX78"
+            },
+            "VQDRfl_pYauYMDgVWZhfxRME4KefOeeC2ZQsEb6gY7g V1": {
+                "rateCode": "J6BUHK8CJW2PAG7G.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1540000000",
+                "RegionlessRateCode": "VQDRfl_pYauYMDgVWZhfxRME4KefOeeC2ZQsEb6gY7g"
+            },
+            "ZO-p_TI26JusrjKq5WteuWppOW8qSXxLKWFpTl08aNs V1": {
+                "rateCode": "CHSQNZCVTVUAWQTR.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1930000000",
+                "RegionlessRateCode": "ZO-p_TI26JusrjKq5WteuWppOW8qSXxLKWFpTl08aNs"
+            },
+            "_YZbWffD3S7pXqduokW1YoHAhMIBeGcc0fBdELvtY70 V1": {
+                "rateCode": "6T3S5SDZBG2YQEJZ.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1930000000",
+                "RegionlessRateCode": "_YZbWffD3S7pXqduokW1YoHAhMIBeGcc0fBdELvtY70"
+            },
+            "annXp-txapZaQQpv_Dhenfyjbl4Banhwt_NKZbPaoPg V1": {
+                "rateCode": "CKPEBS9A5TBRGVKG.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1930000000",
+                "RegionlessRateCode": "annXp-txapZaQQpv_Dhenfyjbl4Banhwt_NKZbPaoPg"
+            },
+            "b2UUc-oos-tSy0P2o1LYhhLv0p3xPaTAIF3bqCoOckE V1": {
+                "rateCode": "C8M7KRPRY5JPTGMS.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1930000000",
+                "RegionlessRateCode": "b2UUc-oos-tSy0P2o1LYhhLv0p3xPaTAIF3bqCoOckE"
+            },
+            "iBWnkXF_EaigyrRHZLAuH2GH_kkP3Obfs9fnTdLEu_Y V1": {
+                "rateCode": "ZNU6Y9T73WNQ6RDG.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1330000000",
+                "RegionlessRateCode": "iBWnkXF_EaigyrRHZLAuH2GH_kkP3Obfs9fnTdLEu_Y"
+            },
+            "jl_Mn7ryBF85V8uVTefPP6YPZQkcSbbA0H4aVXjAqT8 V1": {
+                "rateCode": "2JC4EP85KFCWKTK4.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1540000000",
+                "RegionlessRateCode": "jl_Mn7ryBF85V8uVTefPP6YPZQkcSbbA0H4aVXjAqT8"
+            },
+            "qEx2E7EST1oGUbYv7K0j74P4SWKXpSBIwY70CFErBDI V1": {
+                "rateCode": "ZSGFFSK9BTHHYY88.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1540000000",
+                "RegionlessRateCode": "qEx2E7EST1oGUbYv7K0j74P4SWKXpSBIwY70CFErBDI"
+            },
+            "qL39PrZAVCzQNBvJFNppRv44o_loys_LqjsNfM-z1CU V1": {
+                "rateCode": "GVUAZFQWYW5W5UV4.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1340000000",
+                "RegionlessRateCode": "qL39PrZAVCzQNBvJFNppRv44o_loys_LqjsNfM-z1CU"
+            },
+            "rr8v9OuHF5GRJLFpFUn7DtjDPwygv7Qzwa28uY9A0Es V1": {
+                "rateCode": "U8BZ82E2V7FWV9A9.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1930000000",
+                "RegionlessRateCode": "rr8v9OuHF5GRJLFpFUn7DtjDPwygv7Qzwa28uY9A0Es"
+            },
+            "tTtHfsEfxOqKeLEG3dty2wBeHhSeJ47_93MuOHIEfyY V1": {
+                "rateCode": "2Q3DEN3GXJ5KXXVV.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1340000000",
+                "RegionlessRateCode": "tTtHfsEfxOqKeLEG3dty2wBeHhSeJ47_93MuOHIEfyY"
+            },
+            "xcvAe_k5BIOWhCTPKVP8ATH8XQSkoec_QqAjKd8ep9A V1": {
+                "rateCode": "KU5T5NUYZP7FYAZS.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1330000000",
+                "RegionlessRateCode": "xcvAe_k5BIOWhCTPKVP8ATH8XQSkoec_QqAjKd8ep9A"
+            },
+            "xdTwudGdcLRp-02RcOdB7K12C_wh3bpccPQXmK9b9WY V1": {
+                "rateCode": "YSKQYGZJKRKZ8F3N.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1540000000",
+                "RegionlessRateCode": "xdTwudGdcLRp-02RcOdB7K12C_wh3bpccPQXmK9b9WY"
+            },
+            "ydurKixp7TU1A7YWR12x7W0Y3h0cVsW2TlHn3J5xxNo V1": {
+                "rateCode": "5U6G6XXTXMEBX5VC.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1330000000",
+                "RegionlessRateCode": "ydurKixp7TU1A7YWR12x7W0Y3h0cVsW2TlHn3J5xxNo"
+            },
+            "zEG-RQ-VgqM2p_CSKqwr1bX_Y4toY2H3g6Mv3UTeyq0 V1": {
+                "rateCode": "XRTFFG442TN26PPS.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1930000000",
+                "RegionlessRateCode": "zEG-RQ-VgqM2p_CSKqwr1bX_Y4toY2H3g6Mv3UTeyq0"
+            },
+            "ztfupgLSwa2s9eLEYjh15vMVd4qj0QPh_68ztC8EBPQ V1": {
+                "rateCode": "PJWVZ64SV4JQ7VNV.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.0340000000",
+                "RegionlessRateCode": "ztfupgLSwa2s9eLEYjh15vMVd4qj0QPh_68ztC8EBPQ"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.4xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "8QNWSZPT89BM398M.JRTCKXETXF.6YS6EN2CT7",
+                "price": "1.9760000000",
+                "RegionlessRateCode": "3ghSQLUB2D080wQGLtoKlpchmXzp4DDW0z8bQyX6Kvo",
+                "Instance Type": "db.m7i.4xlarge",
+                "Memory": "64 GiB",
+                "vCPU": "16",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Standard Two Bring your own license db r7i.large Memory optimized Single-AZ Current Generation": {
+                "rateCode": "JYGMXES8UG4MBNG9.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.3000000000",
+                "RegionlessRateCode": "4pUEzexFkOxlNIfcYaHg_mZfExE37G10EQz6Gm-me18",
+                "Instance Type": "db.r7i.large",
+                "Memory": "16 GiB",
+                "vCPU": "2",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.12xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "W74UAXN5RKF6KHBA.JRTCKXETXF.6YS6EN2CT7",
+                "price": "7.2000000000",
+                "RegionlessRateCode": "64xKO4f83iqNA9oVy8_Az72Oqv8mFhq6XDrnXg0z6XM",
+                "Instance Type": "db.r7i.12xlarge",
+                "Memory": "384 GiB",
+                "vCPU": "48",
+                "Network Performance": "18.75 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.4xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "BJ7HNVSP3CTE3EEA.JRTCKXETXF.6YS6EN2CT7",
+                "price": "2.4000000000",
+                "RegionlessRateCode": "8M4K7ct0zMkhcAtz1w78IxzQHnIj8g-F-N3CQYyVhZ4",
+                "Instance Type": "db.r7i.4xlarge",
+                "Memory": "128 GiB",
+                "vCPU": "16",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.large General purpose Single-AZ Current Generation": {
+                "rateCode": "QB3R7QR39PJBS3B3.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.2470000000",
+                "RegionlessRateCode": "AUjnLczyirt8CKAdg3Le4U2tSYkT3_cTja_SwX-WqP0",
+                "Instance Type": "db.m7i.large",
+                "Memory": "8 GiB",
+                "vCPU": "2",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.16xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "NN49MWMAZWHXU3ZE.JRTCKXETXF.6YS6EN2CT7",
+                "price": "9.6000000000",
+                "RegionlessRateCode": "B7ulxcLPwThpLSyPK2-p7tWz8tfo8VT7iq3VyedyPQE",
+                "Instance Type": "db.r7i.16xlarge",
+                "Memory": "512 GiB",
+                "vCPU": "64",
+                "Network Performance": "25 Gbps"
+            },
+            "Database Instance Oracle Standard Two Bring your own license db m7i.xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "KX3XYCCB9DB2AWY6.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.4940000000",
+                "RegionlessRateCode": "Cm7juZicyWJy0zW0-8Y2E-f6qP1T98NNFTYTpFRVVso",
+                "Instance Type": "db.m7i.xlarge",
+                "Memory": "16 GiB",
+                "vCPU": "4",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.24xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "KAXXKGQAKEX2G6XK.JRTCKXETXF.6YS6EN2CT7",
+                "price": "14.4000000000",
+                "RegionlessRateCode": "EhPkIcWOOK0iUCE7J-6kaHTRuYgOk1TpbuOL1KPKccc",
+                "Instance Type": "db.r7i.24xlarge",
+                "Memory": "768 GiB",
+                "vCPU": "96",
+                "Network Performance": "37.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.8xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "XDNS86FCMP8BHTAQ.JRTCKXETXF.6YS6EN2CT7",
+                "price": "4.8000000000",
+                "RegionlessRateCode": "IS-fOnZv5iH6d_dD4id0GNApqpvL0JCaNH2buXaGfos",
+                "Instance Type": "db.r7i.8xlarge",
+                "Memory": "256 GiB",
+                "vCPU": "32",
+                "Network Performance": "12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.2xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "S3F8BJBRG5RDWS8Y.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.9880000000",
+                "RegionlessRateCode": "Kv-dDn1bvEmCsMHHWh9ffx4HHWMR-oK5ERl_HLPa8rU",
+                "Instance Type": "db.m7i.2xlarge",
+                "Memory": "32 GiB",
+                "vCPU": "8",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Standard Two Bring your own license db r7i.4xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "4S3DKEZRQUW42448.JRTCKXETXF.6YS6EN2CT7",
+                "price": "2.4000000000",
+                "RegionlessRateCode": "MGwVamWw4TiEmyjouS07T1fSOrbfBnn1OhRDqrYczi0",
+                "Instance Type": "db.r7i.4xlarge",
+                "Memory": "128 GiB",
+                "vCPU": "16",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.48xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "8D3P7F68TE5G6M8K.JRTCKXETXF.6YS6EN2CT7",
+                "price": "23.7120000000",
+                "RegionlessRateCode": "N7cDmzGJmybwNFTPMateQPzVk-UDIdFBzcPZ2cz6Fqw",
+                "Instance Type": "db.m7i.48xlarge",
+                "Memory": "768 GiB",
+                "vCPU": "192",
+                "Network Performance": "50 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "QTWHMWPYG64ZAM2J.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.6000000000",
+                "RegionlessRateCode": "TUIPifmd1JMvpgUNy5VNiMm8yb2ITgdFyDsMa9iSLbs",
+                "Instance Type": "db.r7i.xlarge",
+                "Memory": "32 GiB",
+                "vCPU": "4",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.8xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "QKRYMZW2982QUXUQ.JRTCKXETXF.6YS6EN2CT7",
+                "price": "3.9520000000",
+                "RegionlessRateCode": "UecZQ8t6_ziqhUKKjIbx1o6htQVquYdlvGVHcPHk0bk",
+                "Instance Type": "db.m7i.8xlarge",
+                "Memory": "128 GiB",
+                "vCPU": "32",
+                "Network Performance": "12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.48xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "SN4B29E8FWEB7EGC.JRTCKXETXF.6YS6EN2CT7",
+                "price": "28.8000000000",
+                "RegionlessRateCode": "WnYcp0zSDOW9DqiKOCBwcFHaaR9VNs2QBTfL2OQxrwQ",
+                "Instance Type": "db.r7i.48xlarge",
+                "Memory": "1536 GiB",
+                "vCPU": "192",
+                "Network Performance": "50 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.16xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "G9EDJ8VHZWDQY29H.JRTCKXETXF.6YS6EN2CT7",
+                "price": "7.9040000000",
+                "RegionlessRateCode": "aEG88Uq49IMoDE5IaOP5dH65ok4qh0s0dymzOd4W_sE",
+                "Instance Type": "db.m7i.16xlarge",
+                "Memory": "256 GiB",
+                "vCPU": "64",
+                "Network Performance": "25 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.large Memory optimized Single-AZ Current Generation": {
+                "rateCode": "JTPJZ8JNBJHN894M.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.3000000000",
+                "RegionlessRateCode": "eM4iL6Gkf7ir7nqWDtS9NEpODIQIEykFQXfRTNnfDQ4",
+                "Instance Type": "db.r7i.large",
+                "Memory": "16 GiB",
+                "vCPU": "2",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Standard Two Bring your own license db m7i.large General purpose Single-AZ Current Generation": {
+                "rateCode": "UQJRY7WKVU2S8B3A.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.2470000000",
+                "RegionlessRateCode": "eSCMHH6ftKgJD9RG7m24M_U4yzaKCnDXmwO998BKsPY",
+                "Instance Type": "db.m7i.large",
+                "Memory": "8 GiB",
+                "vCPU": "2",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Standard Two Bring your own license db m7i.4xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "EMU3VYUD3EC25STK.JRTCKXETXF.6YS6EN2CT7",
+                "price": "1.9760000000",
+                "RegionlessRateCode": "kFaRuhHrVBSsY8lI442uRkpN7mZMZJ_9SXphWKAbspI",
+                "Instance Type": "db.m7i.4xlarge",
+                "Memory": "64 GiB",
+                "vCPU": "16",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.2xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "M8B269F8HFFBAYJ2.JRTCKXETXF.6YS6EN2CT7",
+                "price": "1.2000000000",
+                "RegionlessRateCode": "l0QC_GOeSkIyRKCidIlBTc46yYsAiADFnmk9GLDRaG0",
+                "Instance Type": "db.r7i.2xlarge",
+                "Memory": "64 GiB",
+                "vCPU": "8",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.12xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "9B9XS4QQVUNQZY3Y.JRTCKXETXF.6YS6EN2CT7",
+                "price": "5.9280000000",
+                "RegionlessRateCode": "n1JZdwwAt2a3UbczGzT8weGOib3WcpnXgS0M7IH98V8",
+                "Instance Type": "db.m7i.12xlarge",
+                "Memory": "192 GiB",
+                "vCPU": "48",
+                "Network Performance": "18.75 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.24xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "4FXBUUUGBTRGNRSF.JRTCKXETXF.6YS6EN2CT7",
+                "price": "11.8560000000",
+                "RegionlessRateCode": "rKbyqsfi3Q_im2G5myobEKbYeNaY8_AUjELZATd8hTQ",
+                "Instance Type": "db.m7i.24xlarge",
+                "Memory": "384 GiB",
+                "vCPU": "96",
+                "Network Performance": "37.5 Gbps"
+            },
+            "Database Instance Oracle Standard Two Bring your own license db r7i.2xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "M464JAQMHHTJUEBA.JRTCKXETXF.6YS6EN2CT7",
+                "price": "1.2000000000",
+                "RegionlessRateCode": "twSEXKnnAO3A1j8apXofitzEqQ4dvTgkJhJrHAR8FbA",
+                "Instance Type": "db.r7i.2xlarge",
+                "Memory": "64 GiB",
+                "vCPU": "8",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "W6SRU7V2TSTBCR8J.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.4940000000",
+                "RegionlessRateCode": "uny71biFKrA0mtM75tmYl1iK6s0NAsuR2QTjhacF-do",
+                "Instance Type": "db.m7i.xlarge",
+                "Memory": "16 GiB",
+                "vCPU": "4",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Standard Two Bring your own license db r7i.xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "S3ATRC3M9CHMCWNT.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.6000000000",
+                "RegionlessRateCode": "y4bELpot0-hz8ZYo27bptzVP21LLWkreI6WwI1FCZ3w",
+                "Instance Type": "db.r7i.xlarge",
+                "Memory": "32 GiB",
+                "vCPU": "4",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Standard Two Bring your own license db m7i.2xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "F53468M7KJHJCYPR.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.9880000000",
+                "RegionlessRateCode": "yOf0RI6tA3-1eiq-s8_47ktfoCWzjOxgH5gzv7Hpcbg",
+                "Instance Type": "db.m7i.2xlarge",
+                "Memory": "32 GiB",
+                "vCPU": "8",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Provisioned GP3 IOPS Single AZ": {
+                "rateCode": "9YAKXVGRFDCPMHQY.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.0340000000",
+                "RegionlessRateCode": "BRpvVDmL7k2hhwenfWtn7UcnrIQDDz9yudNcbVgjsew"
+            },
+            "Provisioned Throughput Single AZ": {
+                "rateCode": "W2M4MC6Q73W343E8.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1340000000",
+                "RegionlessRateCode": "HYVXnBXtM-Ve4EZsppfPH0LpLwAZCiuFdvZ4o1qrJKU"
+            },
+            "Database Storage Single AZ General Purpose-GP3": {
+                "rateCode": "QFSF2ARJ8XBJ5AUW.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1930000000",
+                "RegionlessRateCode": "KDKFX_EgRDmPgG2Cw7o8aHZXCXseAyiNZ5GoAgjWApk"
+            },
+            "Provisioned IO2 IOPS Single AZ": {
+                "rateCode": "J6BUHK8CJW2PAG7G.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1540000000",
+                "RegionlessRateCode": "VQDRfl_pYauYMDgVWZhfxRME4KefOeeC2ZQsEb6gY7g"
+            },
+            "Database Storage Single AZ Provisioned IOPS-IO2": {
+                "rateCode": "C8M7KRPRY5JPTGMS.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1930000000",
+                "RegionlessRateCode": "b2UUc-oos-tSy0P2o1LYhhLv0p3xPaTAIF3bqCoOckE"
+            },
+            "Storage Snapshot": {
+                "rateCode": "ZNU6Y9T73WNQ6RDG.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1330000000",
+                "RegionlessRateCode": "iBWnkXF_EaigyrRHZLAuH2GH_kkP3Obfs9fnTdLEu_Y"
+            },
+            "Provisioned IOPS Single AZ": {
+                "rateCode": "2JC4EP85KFCWKTK4.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1540000000",
+                "RegionlessRateCode": "jl_Mn7ryBF85V8uVTefPP6YPZQkcSbbA0H4aVXjAqT8"
+            },
+            "Database Storage Single AZ Provisioned IOPS": {
+                "rateCode": "XRTFFG442TN26PPS.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1930000000",
+                "RegionlessRateCode": "zEG-RQ-VgqM2p_CSKqwr1bX_Y4toY2H3g6Mv3UTeyq0"
+            }
+        },
         "US West (Oregon)": {
             "-0qFzkMa4WzOD0rADeFvepJi1EHJabPoM0LLBEpeXfQ": {
                 "rateCode": "VMSP64E4KG9FQHRX.JRTCKXETXF.6YS6EN2CT7",
@@ -93000,6 +93630,636 @@
                 "rateCode": "S4VX3FGD7HX2J3HK.JRTCKXETXF.6YS6EN2CT7",
                 "price": "0.2500000000",
                 "RegionlessRateCode": "zUx2zRRCeSAWO-oxt1Eo-61JF1mtI8x_j6xwBV7XIcs"
+            }
+        },
+        "Turkey (Istanbul)": {
+            "3ghSQLUB2D080wQGLtoKlpchmXzp4DDW0z8bQyX6Kvo": {
+                "rateCode": "M292MAB9WYS969D4.JRTCKXETXF.6YS6EN2CT7",
+                "price": "1.7810000000",
+                "RegionlessRateCode": "3ghSQLUB2D080wQGLtoKlpchmXzp4DDW0z8bQyX6Kvo",
+                "Instance Type": "db.m7i.4xlarge",
+                "Memory": "64 GiB",
+                "vCPU": "16",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "4pUEzexFkOxlNIfcYaHg_mZfExE37G10EQz6Gm-me18": {
+                "rateCode": "ZEDT2BGHZ9JYRFR6.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.3200000000",
+                "RegionlessRateCode": "4pUEzexFkOxlNIfcYaHg_mZfExE37G10EQz6Gm-me18",
+                "Instance Type": "db.r7i.large",
+                "Memory": "16 GiB",
+                "vCPU": "2",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "64xKO4f83iqNA9oVy8_Az72Oqv8mFhq6XDrnXg0z6XM": {
+                "rateCode": "MQFCB3744H2NNJP6.JRTCKXETXF.6YS6EN2CT7",
+                "price": "7.6860000000",
+                "RegionlessRateCode": "64xKO4f83iqNA9oVy8_Az72Oqv8mFhq6XDrnXg0z6XM",
+                "Instance Type": "db.r7i.12xlarge",
+                "Memory": "384 GiB",
+                "vCPU": "48",
+                "Network Performance": "18.75 Gbps"
+            },
+            "8M4K7ct0zMkhcAtz1w78IxzQHnIj8g-F-N3CQYyVhZ4": {
+                "rateCode": "YDRT35VCZUR69YWF.JRTCKXETXF.6YS6EN2CT7",
+                "price": "2.5620000000",
+                "RegionlessRateCode": "8M4K7ct0zMkhcAtz1w78IxzQHnIj8g-F-N3CQYyVhZ4",
+                "Instance Type": "db.r7i.4xlarge",
+                "Memory": "128 GiB",
+                "vCPU": "16",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "AUjnLczyirt8CKAdg3Le4U2tSYkT3_cTja_SwX-WqP0": {
+                "rateCode": "YXT8Y367EWG9N2G3.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.2230000000",
+                "RegionlessRateCode": "AUjnLczyirt8CKAdg3Le4U2tSYkT3_cTja_SwX-WqP0",
+                "Instance Type": "db.m7i.large",
+                "Memory": "8 GiB",
+                "vCPU": "2",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "B7ulxcLPwThpLSyPK2-p7tWz8tfo8VT7iq3VyedyPQE": {
+                "rateCode": "Z46CHAKZ3PB9B9E9.JRTCKXETXF.6YS6EN2CT7",
+                "price": "10.2480000000",
+                "RegionlessRateCode": "B7ulxcLPwThpLSyPK2-p7tWz8tfo8VT7iq3VyedyPQE",
+                "Instance Type": "db.r7i.16xlarge",
+                "Memory": "512 GiB",
+                "vCPU": "64",
+                "Network Performance": "25 Gbps"
+            },
+            "Cm7juZicyWJy0zW0-8Y2E-f6qP1T98NNFTYTpFRVVso": {
+                "rateCode": "FV98UVJAC2PPC9JH.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.4450000000",
+                "RegionlessRateCode": "Cm7juZicyWJy0zW0-8Y2E-f6qP1T98NNFTYTpFRVVso",
+                "Instance Type": "db.m7i.xlarge",
+                "Memory": "16 GiB",
+                "vCPU": "4",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "EhPkIcWOOK0iUCE7J-6kaHTRuYgOk1TpbuOL1KPKccc": {
+                "rateCode": "ZQXJW44NF753XBRB.JRTCKXETXF.6YS6EN2CT7",
+                "price": "15.3720000000",
+                "RegionlessRateCode": "EhPkIcWOOK0iUCE7J-6kaHTRuYgOk1TpbuOL1KPKccc",
+                "Instance Type": "db.r7i.24xlarge",
+                "Memory": "768 GiB",
+                "vCPU": "96",
+                "Network Performance": "37.5 Gbps"
+            },
+            "IS-fOnZv5iH6d_dD4id0GNApqpvL0JCaNH2buXaGfos": {
+                "rateCode": "TV8SR4JZN98HGWKY.JRTCKXETXF.6YS6EN2CT7",
+                "price": "5.1240000000",
+                "RegionlessRateCode": "IS-fOnZv5iH6d_dD4id0GNApqpvL0JCaNH2buXaGfos",
+                "Instance Type": "db.r7i.8xlarge",
+                "Memory": "256 GiB",
+                "vCPU": "32",
+                "Network Performance": "12.5 Gbps"
+            },
+            "Kv-dDn1bvEmCsMHHWh9ffx4HHWMR-oK5ERl_HLPa8rU": {
+                "rateCode": "2MEF83C8ZYQC23TA.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.8900000000",
+                "RegionlessRateCode": "Kv-dDn1bvEmCsMHHWh9ffx4HHWMR-oK5ERl_HLPa8rU",
+                "Instance Type": "db.m7i.2xlarge",
+                "Memory": "32 GiB",
+                "vCPU": "8",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "MGwVamWw4TiEmyjouS07T1fSOrbfBnn1OhRDqrYczi0": {
+                "rateCode": "METD4FY3JVUW739G.JRTCKXETXF.6YS6EN2CT7",
+                "price": "2.5620000000",
+                "RegionlessRateCode": "MGwVamWw4TiEmyjouS07T1fSOrbfBnn1OhRDqrYczi0",
+                "Instance Type": "db.r7i.4xlarge",
+                "Memory": "128 GiB",
+                "vCPU": "16",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "N7cDmzGJmybwNFTPMateQPzVk-UDIdFBzcPZ2cz6Fqw": {
+                "rateCode": "GTSH9A8P3C6T9VGJ.JRTCKXETXF.6YS6EN2CT7",
+                "price": "21.3700000000",
+                "RegionlessRateCode": "N7cDmzGJmybwNFTPMateQPzVk-UDIdFBzcPZ2cz6Fqw",
+                "Instance Type": "db.m7i.48xlarge",
+                "Memory": "768 GiB",
+                "vCPU": "192",
+                "Network Performance": "50 Gbps"
+            },
+            "TUIPifmd1JMvpgUNy5VNiMm8yb2ITgdFyDsMa9iSLbs": {
+                "rateCode": "R5MAUPP4R3GDHU5Y.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.6410000000",
+                "RegionlessRateCode": "TUIPifmd1JMvpgUNy5VNiMm8yb2ITgdFyDsMa9iSLbs",
+                "Instance Type": "db.r7i.xlarge",
+                "Memory": "32 GiB",
+                "vCPU": "4",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "UecZQ8t6_ziqhUKKjIbx1o6htQVquYdlvGVHcPHk0bk": {
+                "rateCode": "4BW437ZNXPTU9PMM.JRTCKXETXF.6YS6EN2CT7",
+                "price": "3.5620000000",
+                "RegionlessRateCode": "UecZQ8t6_ziqhUKKjIbx1o6htQVquYdlvGVHcPHk0bk",
+                "Instance Type": "db.m7i.8xlarge",
+                "Memory": "128 GiB",
+                "vCPU": "32",
+                "Network Performance": "12.5 Gbps"
+            },
+            "WnYcp0zSDOW9DqiKOCBwcFHaaR9VNs2QBTfL2OQxrwQ": {
+                "rateCode": "22YYDF9XAMF5KC9K.JRTCKXETXF.6YS6EN2CT7",
+                "price": "30.7440000000",
+                "RegionlessRateCode": "WnYcp0zSDOW9DqiKOCBwcFHaaR9VNs2QBTfL2OQxrwQ",
+                "Instance Type": "db.r7i.48xlarge",
+                "Memory": "1536 GiB",
+                "vCPU": "192",
+                "Network Performance": "50 Gbps"
+            },
+            "aEG88Uq49IMoDE5IaOP5dH65ok4qh0s0dymzOd4W_sE": {
+                "rateCode": "GTY6NQ3KUQXKHRU5.JRTCKXETXF.6YS6EN2CT7",
+                "price": "7.1230000000",
+                "RegionlessRateCode": "aEG88Uq49IMoDE5IaOP5dH65ok4qh0s0dymzOd4W_sE",
+                "Instance Type": "db.m7i.16xlarge",
+                "Memory": "256 GiB",
+                "vCPU": "64",
+                "Network Performance": "25 Gbps"
+            },
+            "eM4iL6Gkf7ir7nqWDtS9NEpODIQIEykFQXfRTNnfDQ4": {
+                "rateCode": "MTADM25TA6B3ZDSF.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.3200000000",
+                "RegionlessRateCode": "eM4iL6Gkf7ir7nqWDtS9NEpODIQIEykFQXfRTNnfDQ4",
+                "Instance Type": "db.r7i.large",
+                "Memory": "16 GiB",
+                "vCPU": "2",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "eSCMHH6ftKgJD9RG7m24M_U4yzaKCnDXmwO998BKsPY": {
+                "rateCode": "JTX9Y6YZKH5U7J7T.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.2230000000",
+                "RegionlessRateCode": "eSCMHH6ftKgJD9RG7m24M_U4yzaKCnDXmwO998BKsPY",
+                "Instance Type": "db.m7i.large",
+                "Memory": "8 GiB",
+                "vCPU": "2",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "kFaRuhHrVBSsY8lI442uRkpN7mZMZJ_9SXphWKAbspI": {
+                "rateCode": "CJ8Z4UMR4M3DPTNV.JRTCKXETXF.6YS6EN2CT7",
+                "price": "1.7810000000",
+                "RegionlessRateCode": "kFaRuhHrVBSsY8lI442uRkpN7mZMZJ_9SXphWKAbspI",
+                "Instance Type": "db.m7i.4xlarge",
+                "Memory": "64 GiB",
+                "vCPU": "16",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "l0QC_GOeSkIyRKCidIlBTc46yYsAiADFnmk9GLDRaG0": {
+                "rateCode": "SFRJ3Z9H8CXHM2MM.JRTCKXETXF.6YS6EN2CT7",
+                "price": "1.2810000000",
+                "RegionlessRateCode": "l0QC_GOeSkIyRKCidIlBTc46yYsAiADFnmk9GLDRaG0",
+                "Instance Type": "db.r7i.2xlarge",
+                "Memory": "64 GiB",
+                "vCPU": "8",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "n1JZdwwAt2a3UbczGzT8weGOib3WcpnXgS0M7IH98V8": {
+                "rateCode": "KXHXC6NC4H4YH2Q6.JRTCKXETXF.6YS6EN2CT7",
+                "price": "5.3420000000",
+                "RegionlessRateCode": "n1JZdwwAt2a3UbczGzT8weGOib3WcpnXgS0M7IH98V8",
+                "Instance Type": "db.m7i.12xlarge",
+                "Memory": "192 GiB",
+                "vCPU": "48",
+                "Network Performance": "18.75 Gbps"
+            },
+            "rKbyqsfi3Q_im2G5myobEKbYeNaY8_AUjELZATd8hTQ": {
+                "rateCode": "ZWH7MK8MUST5HV73.JRTCKXETXF.6YS6EN2CT7",
+                "price": "10.6850000000",
+                "RegionlessRateCode": "rKbyqsfi3Q_im2G5myobEKbYeNaY8_AUjELZATd8hTQ",
+                "Instance Type": "db.m7i.24xlarge",
+                "Memory": "384 GiB",
+                "vCPU": "96",
+                "Network Performance": "37.5 Gbps"
+            },
+            "twSEXKnnAO3A1j8apXofitzEqQ4dvTgkJhJrHAR8FbA": {
+                "rateCode": "MH5NNHK8G23HDJSG.JRTCKXETXF.6YS6EN2CT7",
+                "price": "1.2810000000",
+                "RegionlessRateCode": "twSEXKnnAO3A1j8apXofitzEqQ4dvTgkJhJrHAR8FbA",
+                "Instance Type": "db.r7i.2xlarge",
+                "Memory": "64 GiB",
+                "vCPU": "8",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "uny71biFKrA0mtM75tmYl1iK6s0NAsuR2QTjhacF-do": {
+                "rateCode": "AWPRV4ZUTWEPMTY9.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.4450000000",
+                "RegionlessRateCode": "uny71biFKrA0mtM75tmYl1iK6s0NAsuR2QTjhacF-do",
+                "Instance Type": "db.m7i.xlarge",
+                "Memory": "16 GiB",
+                "vCPU": "4",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "y4bELpot0-hz8ZYo27bptzVP21LLWkreI6WwI1FCZ3w": {
+                "rateCode": "YJSNXUTFZWRY9HWQ.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.6410000000",
+                "RegionlessRateCode": "y4bELpot0-hz8ZYo27bptzVP21LLWkreI6WwI1FCZ3w",
+                "Instance Type": "db.r7i.xlarge",
+                "Memory": "32 GiB",
+                "vCPU": "4",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "yOf0RI6tA3-1eiq-s8_47ktfoCWzjOxgH5gzv7Hpcbg": {
+                "rateCode": "7RSQ6WQUUUMYJ6D8.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.8900000000",
+                "RegionlessRateCode": "yOf0RI6tA3-1eiq-s8_47ktfoCWzjOxgH5gzv7Hpcbg",
+                "Instance Type": "db.m7i.2xlarge",
+                "Memory": "32 GiB",
+                "vCPU": "8",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Ax4Mmj7cG_lBB8THQoXtGkZlkFmWjZy0R4R3UNOG-y0 V1": {
+                "rateCode": "USUKPSP4Q5NRF9TA.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1730000000",
+                "RegionlessRateCode": "Ax4Mmj7cG_lBB8THQoXtGkZlkFmWjZy0R4R3UNOG-y0"
+            },
+            "BRpvVDmL7k2hhwenfWtn7UcnrIQDDz9yudNcbVgjsew V1": {
+                "rateCode": "E85ZMUCZPTS2ZT2U.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.0350000000",
+                "RegionlessRateCode": "BRpvVDmL7k2hhwenfWtn7UcnrIQDDz9yudNcbVgjsew"
+            },
+            "EYvfR3bgPy9tSWjDHLIdnMhmrz2EQYTuZvrfGQYPQDs V1": {
+                "rateCode": "BQTCM766X5WNK4U9.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.0350000000",
+                "RegionlessRateCode": "EYvfR3bgPy9tSWjDHLIdnMhmrz2EQYTuZvrfGQYPQDs"
+            },
+            "EZU5WaDo3pWn3kKVGybXKZB0kEYx90Wrd3pm_DR61Ew V1": {
+                "rateCode": "KR84YHP5EREHH7U8.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1990000000",
+                "RegionlessRateCode": "EZU5WaDo3pWn3kKVGybXKZB0kEYx90Wrd3pm_DR61Ew"
+            },
+            "HYVXnBXtM-Ve4EZsppfPH0LpLwAZCiuFdvZ4o1qrJKU V1": {
+                "rateCode": "4ZGBJXPT8WYTY7C3.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1380000000",
+                "RegionlessRateCode": "HYVXnBXtM-Ve4EZsppfPH0LpLwAZCiuFdvZ4o1qrJKU"
+            },
+            "KDKFX_EgRDmPgG2Cw7o8aHZXCXseAyiNZ5GoAgjWApk V1": {
+                "rateCode": "CGQMG98QPXTXDA3X.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1990000000",
+                "RegionlessRateCode": "KDKFX_EgRDmPgG2Cw7o8aHZXCXseAyiNZ5GoAgjWApk"
+            },
+            "P-Hb5kjCRZYPWAFFev6aA1KsNj9t-eaLhm-C31mtxZo V1": {
+                "rateCode": "Q627KX73DPM5EAE5.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1730000000",
+                "RegionlessRateCode": "P-Hb5kjCRZYPWAFFev6aA1KsNj9t-eaLhm-C31mtxZo"
+            },
+            "QowoZ1pz57V_Pe4lRFhXpkE4HuUhMbUKF_Z6uM5sX78 V1": {
+                "rateCode": "WPSMC6399PMQXAVQ.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.2160000000",
+                "RegionlessRateCode": "QowoZ1pz57V_Pe4lRFhXpkE4HuUhMbUKF_Z6uM5sX78"
+            },
+            "VQDRfl_pYauYMDgVWZhfxRME4KefOeeC2ZQsEb6gY7g V1": {
+                "rateCode": "5TQTPNHBA2V2XWN4.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1730000000",
+                "RegionlessRateCode": "VQDRfl_pYauYMDgVWZhfxRME4KefOeeC2ZQsEb6gY7g"
+            },
+            "ZO-p_TI26JusrjKq5WteuWppOW8qSXxLKWFpTl08aNs V1": {
+                "rateCode": "C9Y9GZP5BSXTFVXZ.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1990000000",
+                "RegionlessRateCode": "ZO-p_TI26JusrjKq5WteuWppOW8qSXxLKWFpTl08aNs"
+            },
+            "_YZbWffD3S7pXqduokW1YoHAhMIBeGcc0fBdELvtY70 V1": {
+                "rateCode": "D6JH2TXF9YS7RT7D.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.2160000000",
+                "RegionlessRateCode": "_YZbWffD3S7pXqduokW1YoHAhMIBeGcc0fBdELvtY70"
+            },
+            "annXp-txapZaQQpv_Dhenfyjbl4Banhwt_NKZbPaoPg V1": {
+                "rateCode": "J8TJ3RXVFP2TTT9B.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.2160000000",
+                "RegionlessRateCode": "annXp-txapZaQQpv_Dhenfyjbl4Banhwt_NKZbPaoPg"
+            },
+            "b2UUc-oos-tSy0P2o1LYhhLv0p3xPaTAIF3bqCoOckE V1": {
+                "rateCode": "6KENTUGWVZ78ASQ2.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.2160000000",
+                "RegionlessRateCode": "b2UUc-oos-tSy0P2o1LYhhLv0p3xPaTAIF3bqCoOckE"
+            },
+            "iBWnkXF_EaigyrRHZLAuH2GH_kkP3Obfs9fnTdLEu_Y V1": {
+                "rateCode": "4UC2QFPTK9MBDU87.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1490000000",
+                "RegionlessRateCode": "iBWnkXF_EaigyrRHZLAuH2GH_kkP3Obfs9fnTdLEu_Y"
+            },
+            "jl_Mn7ryBF85V8uVTefPP6YPZQkcSbbA0H4aVXjAqT8 V1": {
+                "rateCode": "EM5QT38AD57UCHYX.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1730000000",
+                "RegionlessRateCode": "jl_Mn7ryBF85V8uVTefPP6YPZQkcSbbA0H4aVXjAqT8"
+            },
+            "qEx2E7EST1oGUbYv7K0j74P4SWKXpSBIwY70CFErBDI V1": {
+                "rateCode": "X6MEMSP42VT6UZVM.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1730000000",
+                "RegionlessRateCode": "qEx2E7EST1oGUbYv7K0j74P4SWKXpSBIwY70CFErBDI"
+            },
+            "qL39PrZAVCzQNBvJFNppRv44o_loys_LqjsNfM-z1CU V1": {
+                "rateCode": "ZYUK699A77N9B2QT.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1380000000",
+                "RegionlessRateCode": "qL39PrZAVCzQNBvJFNppRv44o_loys_LqjsNfM-z1CU"
+            },
+            "rr8v9OuHF5GRJLFpFUn7DtjDPwygv7Qzwa28uY9A0Es V1": {
+                "rateCode": "FTBNDKDXPH4357G8.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.2160000000",
+                "RegionlessRateCode": "rr8v9OuHF5GRJLFpFUn7DtjDPwygv7Qzwa28uY9A0Es"
+            },
+            "tTtHfsEfxOqKeLEG3dty2wBeHhSeJ47_93MuOHIEfyY V1": {
+                "rateCode": "WG66255AAASA8SUD.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1380000000",
+                "RegionlessRateCode": "tTtHfsEfxOqKeLEG3dty2wBeHhSeJ47_93MuOHIEfyY"
+            },
+            "xcvAe_k5BIOWhCTPKVP8ATH8XQSkoec_QqAjKd8ep9A V1": {
+                "rateCode": "QTZZZA5AH6FE6JGW.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1490000000",
+                "RegionlessRateCode": "xcvAe_k5BIOWhCTPKVP8ATH8XQSkoec_QqAjKd8ep9A"
+            },
+            "xdTwudGdcLRp-02RcOdB7K12C_wh3bpccPQXmK9b9WY V1": {
+                "rateCode": "KJK2RJMUYVHEVSQJ.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1730000000",
+                "RegionlessRateCode": "xdTwudGdcLRp-02RcOdB7K12C_wh3bpccPQXmK9b9WY"
+            },
+            "ydurKixp7TU1A7YWR12x7W0Y3h0cVsW2TlHn3J5xxNo V1": {
+                "rateCode": "ANN6ADP7JT223VW4.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1490000000",
+                "RegionlessRateCode": "ydurKixp7TU1A7YWR12x7W0Y3h0cVsW2TlHn3J5xxNo"
+            },
+            "zEG-RQ-VgqM2p_CSKqwr1bX_Y4toY2H3g6Mv3UTeyq0 V1": {
+                "rateCode": "TJG89C5RQTFUS479.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.2160000000",
+                "RegionlessRateCode": "zEG-RQ-VgqM2p_CSKqwr1bX_Y4toY2H3g6Mv3UTeyq0"
+            },
+            "ztfupgLSwa2s9eLEYjh15vMVd4qj0QPh_68ztC8EBPQ V1": {
+                "rateCode": "XVP86DPQUHUXT8WR.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.0350000000",
+                "RegionlessRateCode": "ztfupgLSwa2s9eLEYjh15vMVd4qj0QPh_68ztC8EBPQ"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.4xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "M292MAB9WYS969D4.JRTCKXETXF.6YS6EN2CT7",
+                "price": "1.7810000000",
+                "RegionlessRateCode": "3ghSQLUB2D080wQGLtoKlpchmXzp4DDW0z8bQyX6Kvo",
+                "Instance Type": "db.m7i.4xlarge",
+                "Memory": "64 GiB",
+                "vCPU": "16",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Standard Two Bring your own license db r7i.large Memory optimized Single-AZ Current Generation": {
+                "rateCode": "ZEDT2BGHZ9JYRFR6.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.3200000000",
+                "RegionlessRateCode": "4pUEzexFkOxlNIfcYaHg_mZfExE37G10EQz6Gm-me18",
+                "Instance Type": "db.r7i.large",
+                "Memory": "16 GiB",
+                "vCPU": "2",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.12xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "MQFCB3744H2NNJP6.JRTCKXETXF.6YS6EN2CT7",
+                "price": "7.6860000000",
+                "RegionlessRateCode": "64xKO4f83iqNA9oVy8_Az72Oqv8mFhq6XDrnXg0z6XM",
+                "Instance Type": "db.r7i.12xlarge",
+                "Memory": "384 GiB",
+                "vCPU": "48",
+                "Network Performance": "18.75 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.4xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "YDRT35VCZUR69YWF.JRTCKXETXF.6YS6EN2CT7",
+                "price": "2.5620000000",
+                "RegionlessRateCode": "8M4K7ct0zMkhcAtz1w78IxzQHnIj8g-F-N3CQYyVhZ4",
+                "Instance Type": "db.r7i.4xlarge",
+                "Memory": "128 GiB",
+                "vCPU": "16",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.large General purpose Single-AZ Current Generation": {
+                "rateCode": "YXT8Y367EWG9N2G3.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.2230000000",
+                "RegionlessRateCode": "AUjnLczyirt8CKAdg3Le4U2tSYkT3_cTja_SwX-WqP0",
+                "Instance Type": "db.m7i.large",
+                "Memory": "8 GiB",
+                "vCPU": "2",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.16xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "Z46CHAKZ3PB9B9E9.JRTCKXETXF.6YS6EN2CT7",
+                "price": "10.2480000000",
+                "RegionlessRateCode": "B7ulxcLPwThpLSyPK2-p7tWz8tfo8VT7iq3VyedyPQE",
+                "Instance Type": "db.r7i.16xlarge",
+                "Memory": "512 GiB",
+                "vCPU": "64",
+                "Network Performance": "25 Gbps"
+            },
+            "Database Instance Oracle Standard Two Bring your own license db m7i.xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "FV98UVJAC2PPC9JH.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.4450000000",
+                "RegionlessRateCode": "Cm7juZicyWJy0zW0-8Y2E-f6qP1T98NNFTYTpFRVVso",
+                "Instance Type": "db.m7i.xlarge",
+                "Memory": "16 GiB",
+                "vCPU": "4",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.24xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "ZQXJW44NF753XBRB.JRTCKXETXF.6YS6EN2CT7",
+                "price": "15.3720000000",
+                "RegionlessRateCode": "EhPkIcWOOK0iUCE7J-6kaHTRuYgOk1TpbuOL1KPKccc",
+                "Instance Type": "db.r7i.24xlarge",
+                "Memory": "768 GiB",
+                "vCPU": "96",
+                "Network Performance": "37.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.8xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "TV8SR4JZN98HGWKY.JRTCKXETXF.6YS6EN2CT7",
+                "price": "5.1240000000",
+                "RegionlessRateCode": "IS-fOnZv5iH6d_dD4id0GNApqpvL0JCaNH2buXaGfos",
+                "Instance Type": "db.r7i.8xlarge",
+                "Memory": "256 GiB",
+                "vCPU": "32",
+                "Network Performance": "12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.2xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "2MEF83C8ZYQC23TA.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.8900000000",
+                "RegionlessRateCode": "Kv-dDn1bvEmCsMHHWh9ffx4HHWMR-oK5ERl_HLPa8rU",
+                "Instance Type": "db.m7i.2xlarge",
+                "Memory": "32 GiB",
+                "vCPU": "8",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Standard Two Bring your own license db r7i.4xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "METD4FY3JVUW739G.JRTCKXETXF.6YS6EN2CT7",
+                "price": "2.5620000000",
+                "RegionlessRateCode": "MGwVamWw4TiEmyjouS07T1fSOrbfBnn1OhRDqrYczi0",
+                "Instance Type": "db.r7i.4xlarge",
+                "Memory": "128 GiB",
+                "vCPU": "16",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.48xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "GTSH9A8P3C6T9VGJ.JRTCKXETXF.6YS6EN2CT7",
+                "price": "21.3700000000",
+                "RegionlessRateCode": "N7cDmzGJmybwNFTPMateQPzVk-UDIdFBzcPZ2cz6Fqw",
+                "Instance Type": "db.m7i.48xlarge",
+                "Memory": "768 GiB",
+                "vCPU": "192",
+                "Network Performance": "50 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "R5MAUPP4R3GDHU5Y.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.6410000000",
+                "RegionlessRateCode": "TUIPifmd1JMvpgUNy5VNiMm8yb2ITgdFyDsMa9iSLbs",
+                "Instance Type": "db.r7i.xlarge",
+                "Memory": "32 GiB",
+                "vCPU": "4",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.8xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "4BW437ZNXPTU9PMM.JRTCKXETXF.6YS6EN2CT7",
+                "price": "3.5620000000",
+                "RegionlessRateCode": "UecZQ8t6_ziqhUKKjIbx1o6htQVquYdlvGVHcPHk0bk",
+                "Instance Type": "db.m7i.8xlarge",
+                "Memory": "128 GiB",
+                "vCPU": "32",
+                "Network Performance": "12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.48xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "22YYDF9XAMF5KC9K.JRTCKXETXF.6YS6EN2CT7",
+                "price": "30.7440000000",
+                "RegionlessRateCode": "WnYcp0zSDOW9DqiKOCBwcFHaaR9VNs2QBTfL2OQxrwQ",
+                "Instance Type": "db.r7i.48xlarge",
+                "Memory": "1536 GiB",
+                "vCPU": "192",
+                "Network Performance": "50 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.16xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "GTY6NQ3KUQXKHRU5.JRTCKXETXF.6YS6EN2CT7",
+                "price": "7.1230000000",
+                "RegionlessRateCode": "aEG88Uq49IMoDE5IaOP5dH65ok4qh0s0dymzOd4W_sE",
+                "Instance Type": "db.m7i.16xlarge",
+                "Memory": "256 GiB",
+                "vCPU": "64",
+                "Network Performance": "25 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.large Memory optimized Single-AZ Current Generation": {
+                "rateCode": "MTADM25TA6B3ZDSF.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.3200000000",
+                "RegionlessRateCode": "eM4iL6Gkf7ir7nqWDtS9NEpODIQIEykFQXfRTNnfDQ4",
+                "Instance Type": "db.r7i.large",
+                "Memory": "16 GiB",
+                "vCPU": "2",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Standard Two Bring your own license db m7i.large General purpose Single-AZ Current Generation": {
+                "rateCode": "JTX9Y6YZKH5U7J7T.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.2230000000",
+                "RegionlessRateCode": "eSCMHH6ftKgJD9RG7m24M_U4yzaKCnDXmwO998BKsPY",
+                "Instance Type": "db.m7i.large",
+                "Memory": "8 GiB",
+                "vCPU": "2",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Standard Two Bring your own license db m7i.4xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "CJ8Z4UMR4M3DPTNV.JRTCKXETXF.6YS6EN2CT7",
+                "price": "1.7810000000",
+                "RegionlessRateCode": "kFaRuhHrVBSsY8lI442uRkpN7mZMZJ_9SXphWKAbspI",
+                "Instance Type": "db.m7i.4xlarge",
+                "Memory": "64 GiB",
+                "vCPU": "16",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db r7i.2xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "SFRJ3Z9H8CXHM2MM.JRTCKXETXF.6YS6EN2CT7",
+                "price": "1.2810000000",
+                "RegionlessRateCode": "l0QC_GOeSkIyRKCidIlBTc46yYsAiADFnmk9GLDRaG0",
+                "Instance Type": "db.r7i.2xlarge",
+                "Memory": "64 GiB",
+                "vCPU": "8",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.12xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "KXHXC6NC4H4YH2Q6.JRTCKXETXF.6YS6EN2CT7",
+                "price": "5.3420000000",
+                "RegionlessRateCode": "n1JZdwwAt2a3UbczGzT8weGOib3WcpnXgS0M7IH98V8",
+                "Instance Type": "db.m7i.12xlarge",
+                "Memory": "192 GiB",
+                "vCPU": "48",
+                "Network Performance": "18.75 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.24xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "ZWH7MK8MUST5HV73.JRTCKXETXF.6YS6EN2CT7",
+                "price": "10.6850000000",
+                "RegionlessRateCode": "rKbyqsfi3Q_im2G5myobEKbYeNaY8_AUjELZATd8hTQ",
+                "Instance Type": "db.m7i.24xlarge",
+                "Memory": "384 GiB",
+                "vCPU": "96",
+                "Network Performance": "37.5 Gbps"
+            },
+            "Database Instance Oracle Standard Two Bring your own license db r7i.2xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "MH5NNHK8G23HDJSG.JRTCKXETXF.6YS6EN2CT7",
+                "price": "1.2810000000",
+                "RegionlessRateCode": "twSEXKnnAO3A1j8apXofitzEqQ4dvTgkJhJrHAR8FbA",
+                "Instance Type": "db.r7i.2xlarge",
+                "Memory": "64 GiB",
+                "vCPU": "8",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Enterprise Bring your own license db m7i.xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "AWPRV4ZUTWEPMTY9.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.4450000000",
+                "RegionlessRateCode": "uny71biFKrA0mtM75tmYl1iK6s0NAsuR2QTjhacF-do",
+                "Instance Type": "db.m7i.xlarge",
+                "Memory": "16 GiB",
+                "vCPU": "4",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Standard Two Bring your own license db r7i.xlarge Memory optimized Single-AZ Current Generation": {
+                "rateCode": "YJSNXUTFZWRY9HWQ.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.6410000000",
+                "RegionlessRateCode": "y4bELpot0-hz8ZYo27bptzVP21LLWkreI6WwI1FCZ3w",
+                "Instance Type": "db.r7i.xlarge",
+                "Memory": "32 GiB",
+                "vCPU": "4",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Database Instance Oracle Standard Two Bring your own license db m7i.2xlarge General purpose Single-AZ Current Generation": {
+                "rateCode": "7RSQ6WQUUUMYJ6D8.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.8900000000",
+                "RegionlessRateCode": "yOf0RI6tA3-1eiq-s8_47ktfoCWzjOxgH5gzv7Hpcbg",
+                "Instance Type": "db.m7i.2xlarge",
+                "Memory": "32 GiB",
+                "vCPU": "8",
+                "Network Performance": "Up to 12.5 Gbps"
+            },
+            "Provisioned GP3 IOPS Single AZ": {
+                "rateCode": "E85ZMUCZPTS2ZT2U.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.0350000000",
+                "RegionlessRateCode": "BRpvVDmL7k2hhwenfWtn7UcnrIQDDz9yudNcbVgjsew"
+            },
+            "Provisioned Throughput Single AZ": {
+                "rateCode": "4ZGBJXPT8WYTY7C3.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1380000000",
+                "RegionlessRateCode": "HYVXnBXtM-Ve4EZsppfPH0LpLwAZCiuFdvZ4o1qrJKU"
+            },
+            "Database Storage Single AZ General Purpose-GP3": {
+                "rateCode": "CGQMG98QPXTXDA3X.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1990000000",
+                "RegionlessRateCode": "KDKFX_EgRDmPgG2Cw7o8aHZXCXseAyiNZ5GoAgjWApk"
+            },
+            "Provisioned IO2 IOPS Single AZ": {
+                "rateCode": "5TQTPNHBA2V2XWN4.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1730000000",
+                "RegionlessRateCode": "VQDRfl_pYauYMDgVWZhfxRME4KefOeeC2ZQsEb6gY7g"
+            },
+            "Database Storage Single AZ Provisioned IOPS-IO2": {
+                "rateCode": "6KENTUGWVZ78ASQ2.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.2160000000",
+                "RegionlessRateCode": "b2UUc-oos-tSy0P2o1LYhhLv0p3xPaTAIF3bqCoOckE"
+            },
+            "Storage Snapshot": {
+                "rateCode": "4UC2QFPTK9MBDU87.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1490000000",
+                "RegionlessRateCode": "iBWnkXF_EaigyrRHZLAuH2GH_kkP3Obfs9fnTdLEu_Y"
+            },
+            "Provisioned IOPS Single AZ": {
+                "rateCode": "EM5QT38AD57UCHYX.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.1730000000",
+                "RegionlessRateCode": "jl_Mn7ryBF85V8uVTefPP6YPZQkcSbbA0H4aVXjAqT8"
+            },
+            "Database Storage Single AZ Provisioned IOPS": {
+                "rateCode": "TJG89C5RQTFUS479.JRTCKXETXF.6YS6EN2CT7",
+                "price": "0.2160000000",
+                "RegionlessRateCode": "zEG-RQ-VgqM2p_CSKqwr1bX_Y4toY2H3g6Mv3UTeyq0"
             }
         },
         "South America (Sao Paulo)": {
