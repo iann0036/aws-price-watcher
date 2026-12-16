@@ -1,3 +1,121 @@
+## 2026-12-16 18:22
+
+**Modified services:**
+
+- [storagegatewaydeeparchive](processed/storagegatewaydeeparchive.json)
+  - Price increased: Fee for retrieving virtual tape from Deep Archive South America (Chile)  **$0.02** → **$0.05** 🤑
+
+- [bedrockfoundationmodels](processed/bedrockfoundationmodels.json)
+  - Billing metric removed: VaWromcK1wuiluOiSiTwQaOCN9esVgHQPsIruW4jjZY 💥
+  - Billing metric removed: zqS7iGKjJL5t5cXEQrz7aPPi661-ZfgIf1Ki2_tw158 💥
+  - Billing metric removed: 7px82mi8i2MJ_xB3ijbUFcpTl3sgybK-ee9xvEj9O84 💥
+  - Billing metric removed: -9YMZcfeZplguZCnKEezh_0pGSLVGy_STd5GLOdvIiw 💥
+  - Billing metric removed: l9lAnOla_ihuo4VkOIrwiC54X4X_LLyfRFRHtD5rki8 💥
+  - Billing metric removed: 9Lv4OTf1cPUKBpncr1iBR3HJE6L4z3PTIsdpFdG7S3M 💥
+  - Billing metric removed: eWuxWflPOm5T_59zZdO8nsl4mQ-yPr2H3nrYumjCFj0 💥
+  - Billing metric removed: bDulFQfh9A5qd9RvLhRrjh9FcbTA90GYcaYaDLdbAUY 💥
+  - Billing metric removed: 1CKs8HQB48n074aqklktdIJG7NOUSz3DOCdZyUnvG-4 💥
+  - Billing metric removed: P7jbMoeOjnFkphOEPmTn5NIdw30dE8jZLCtmHf5vLJ8 💥
+  - Billing metric removed: pPCbpWj7nLv7SMg8EtpFFI__1ev3hxcRylDPraGP7SE 💥
+  - Billing metric removed: 3gyLgZueKarRHl1t0gH2OC4PpXiKTb2NvsPz_RaZK0I 💥
+  - Billing metric removed: BoG_jFNqCWmRyYnhhwTNHkdXYcw7vhYI5juGAfsMa2k 💥
+  - Billing metric removed: gxjqMBsra6FFVxXy4vzBO3KhC0HdDuCk2e1oVhVby8I 💥
+  - Billing metric removed: O08uK7GWhQFMsHCGbNdkeU-VgibNO7iAbA2hwsKSBl8 💥
+  - Billing metric removed: -bvg5OShZ3ZE77AXGVxjBBeFjNIN4NZ0ai5_CkjhRVU 💥
+  - Billing metric removed: xveZ_rpYdhb_S-GjzXdkRxSrGCtpyShD_6PI-LUR27A 💥
+  - Billing metric removed: CRpgkcmTW_iRBxr5LDezTMRLK5HpD_tjAdnLSJkW_Nw 💥
+  - Billing metric removed: WjKop2_WtKCSKN8fPCsugaJNYUpDIMY1_fxkgD3HOV0 💥
+  - Billing metric removed: OGYgag8XMVVed54jw6Yy86tu6X0SnV9a0wG4nZhq73M 💥
+  - Billing metric removed: IgRA7G7zAbEiUJFKy2Sch_1LFFQy0St7wf0KShckmUg 💥
+  - Billing metric removed: nIPCppQW_0KEhcTiOeQ74wJGkUygTYpW4nF31jn66Y0 💥
+  - Billing metric removed: 8chTlydtUuUvzn3hs91FteJkxlYNlzzxjpBh9lZXVz8 💥
+  - Billing metric removed: i4GLdFVKjJcN-vCkWzexx-sarNuqm9wO1OKUYQ9y5kQ 💥
+  - Billing metric removed: sW9AIfrFs_HqDZrbPUYTaqdWR5bWCrlN6R23TkK0Jrk 💥
+  - Billing metric removed: 6Ov38_ryv2ps5Ae4bSrvzHcR9eqV8IrbYqleraLqwbE 💥
+  - Billing metric removed: YVPCWLjqxejRFM42VRASCw91MLpfH8YXLkaKEe06I9Y 💥
+  - Billing metric removed: 9Znv0iel8bio31NbrXx1otWTGEtiuKtsN_yDy9U3Z1Q 💥
+  - Billing metric removed: fiU7-SlRIpb1tCvJtaauT_zApH1AYZg34Q5OgS1tJdw 💥
+  - Billing metric removed: _vsz8GETPTejzvp1mtXQIHtzgzqfJx9VTH71k6yBJ7s 💥
+  - Billing metric removed: UTcnVyA7vVqM_hs_X3n7kjVbWGbGeNbMIv3S6ULFouo 💥
+  - Billing metric removed: LFPPp30eWwGvrJJDSkH_a7IyMZ9ZE8PV1DeDTXbWMDk 💥
+  - Billing metric removed: oNlAEpVXGTCjrD8lIWIatpyjajFMaTm_Lx3gwSayxnY 💥
+  - Billing metric removed: 2A3UCuTAdds941tHyx3G_9HkHgq3fNND82V8XsYqo_U 💥
+  - Billing metric removed: 0vAXoepYlvAAYDA2zyAT-Wycow62IWFi5GondUhwoQM 💥
+  - Billing metric removed: f2MDrq-Le_fdgqcqbhNy60mnIpH3jutT5ByoVA2Jm9Q 💥
+  - Billing metric removed: Hmrirs98hkTldeEJ8GKr3yxAMsNDvUt6JpuEr0XDJwQ 💥
+  - Billing metric removed: 6cuX5Dk2RVUYgoeL4424jJKk5yETZXqWtuGsoQz5VME 💥
+  - Billing metric removed: tF4UrCciACbIje12vDKritF8-I76HmDblaEEK0lzE8o 💥
+  - Billing metric removed: VuRDuZRLUiQsDM8Qs6TvLJflP-CtePBk9agPszKV8Mk 💥
+  - Billing metric removed: 3L-1HrlU84LC3-s-taKANuRVOISeUKka3-81U2zs8iM 💥
+  - Billing metric removed: mr2AW4Q8j-qwDINRHuWreNU3HLrhjmThebvtVkKDuFM 💥
+  - Billing metric removed: 9hoWbe_525JMK9ZucLDrBJGcgA25TXep57aRciOjUgY 💥
+  - Billing metric removed: u1fTGgpBua3IOqinQjudxXAeGOC2_SZjRSe8jLZdAIA 💥
+  - Billing metric removed: yokd4yobJr_BJX1pdTBSTGGnIbxWU8CCULSdZTOTkVs 💥
+  - Billing metric removed: evjsCMws1wvcQBlCSCrI6a7xhIbHAQzypkIMN896DeY 💥
+  - Billing metric removed: qsP5XndojVz4JOl7MzU8OEz99va_kMeNRYNIFfMNYQg 💥
+  - Billing metric removed: HX5kjVGVpx6PAaxo8ug8-vVFu-eA9qVyijdcu90gmiE 💥
+  - Billing metric removed: JafiJ-_Ih-2N0kD45-34dVf8pawSGGet4PYpQ89yZFE 💥
+  - Billing metric removed: RiWvYPhKxQX-LSxiXOIFQfKv4UOxQqPF9_RwXmnvYXk 💥
+  - Billing metric removed: oI0Bi55z692O5QvJZH4Qb64Jh6LWyEuAABWhOkgAROM 💥
+  - Billing metric removed: aMPP_BBEBpTwtrS7dZ5nBLhxSqncg62dplsg5Fgk0FM 💥
+  - Billing metric removed: 0ZWY4N4tbNYVHY9bJjt6fnCcZiNVVN3gsYWHI-MuYnY 💥
+  - Billing metric removed: Y33_5X43feuhcseTJc1WifUFfd7zs6wWPD2R_SgGrkQ 💥
+  - Billing metric removed: NxT3GNsQqDSagAQ2O_mUPKBgr_kjIIT4IXkEabCxz2c 💥
+  - Billing metric removed: QaZGEKBtVsDYka4He4dH4OPyk2mgDmb39uDfOIND1xA 💥
+  - Billing metric removed: uCkAiDtL1yOfJS9gcxCEJTSHvPB-OIg0mu57a-uhpZs 💥
+  - Billing metric removed: ip-N6YE59US4dHbZp6ipzOdGodxnAz47axwBNOJyjyc 💥
+  - Billing metric removed: XU4SuZhXLgct_ORP8jJwW2vcaEzUZvgaK-EclDDUeN4 💥
+  - Billing metric removed: EZNT56GFIj40XJeBzhnvhUid-zqR02vISXMXqzeMULk 💥
+  - Billing metric removed: h-WvtLudNs-UbzQ3bbJrK1ZWe8JtLAyrXLL9xP7W7ns 💥
+  - Billing metric removed: UIyTJWF7nHbkWIY-KqQ1u0QX2jOLkfqM6LhWqCe6A-Q 💥
+  - Billing metric removed: 230JovgB9tkrazaINjOFgB0yngXRYPelsE5BafOrkJ4 💥
+  - Billing metric removed: EcEe-BDkuyb31ZMMYja9_dO6dkifIkv-KT9VJq8L_iM 💥
+  - Billing metric removed: j47UAhMsvo0Ot6ASn4hM4EbHS1StTpHmGFyybE3KTW4 💥
+  - Billing metric removed: njqCfx8EcRHnSGZq_sQAScGLPgrjmPs66l5mG-aH78U 💥
+  - Billing metric removed: trcee_49IB_JU2qdClYTUzjZlMIr7kyZ7q8E-Dgk-6k 💥
+  - Billing metric removed: EX_8hvU1Xu5DE_GZ5ghOsa4eE9C_-Oj0g7JSvXSev6U 💥
+  - Billing metric removed: 6r8lWVJuvTri1n0qE3NuwuddoPPx1zxiGcX98BLiJ40 💥
+  - Billing metric removed: ZFzA4DSfV4WwAtpol04UPsT-hKhDQ4UQRPguoWDFR0A 💥
+  - Billing metric removed: 0r2wg8FrVOz7WTwMskaGeqKxJl7kgVcbTuY5j6MWkRA 💥
+  - Billing metric removed: DADbSZuI6tbPI3AuJmSVaD1EW-Fxs0NHMkEZHzefQzs 💥
+  - Billing metric removed: 0DtrSi-4cyWMmeMUIWng9yFmV1y2bqkSfm2IgxgOh7c 💥
+  - Billing metric removed: hfn5Jefm79JjIC_NecT-ru5JUoV66XVSJg9vtFgQzVM 💥
+  - Billing metric removed: lHx7EOlrOj6Ev9tBDDlZ2e3Q_80TEnr8vKgqbhPlKlQ 💥
+  - Billing metric removed: rLN0g0JqowXABdytnKI5UyPnLKMiDrOpxQyFQkXGpbs 💥
+  - Billing metric removed: C3aKLsLkeeRnXxfRFwFcgVSQ9mFSq9GPl4qmqpKlB9k 💥
+  - Billing metric removed: VWVzCd4QsAM_MdtgBr12pROTxyWf7x3JJa_42G1lNs0 💥
+  - Billing metric removed: _k2FSCT7rHKSJ3rv8KoOUwv6YBc909Q9mc9MdlPG5ow 💥
+  - Billing metric removed: NN8ECq7rDmdt7ITW0lC8nFTUPRg9RWJfSxkvpxizWUg 💥
+  - Billing metric removed: bvEUQJZoj5XWPLdp0zGR3DdCmCydCLJCQ-ND9Ah7q00 💥
+  - Billing metric removed: AbW2nWHr4ZrSjQkVFpUOr1joSdcvzRmi0z8Gs-TNip0 💥
+  - Billing metric removed: GmiteC1wHdZGTN8tQ0YCjME3ckmk0XOW1T-j7zKggTA 💥
+  - Billing metric removed: czHLV2ADTlUOLc40JU3QXt0ElhuW4vJ-t6bZXrW7knk 💥
+  - Billing metric removed: BthVg_MBIrBbmNx1N1HVQXlFUItQmLOvaS1GmYUNZ1U 💥
+  - Billing metric removed: WaeQxZx1-yxTGznTiP3vpD9g9sd1l1MKPuY1rai78BI 💥
+  - Billing metric removed: 4DsNwhdGdSaRzHMojsvS3r6Q5Kk34FiZ0Lb0iAfpOUE 💥
+  - Billing metric removed: bYKsIvBVLuWEeGuV5oJmPsHnYDTti1_Ls3Lm8RTNzig 💥
+  - Billing metric removed: CHCS4DEAkaD_l0IRzkTBbNno6MHsBsLEHmEPykyBwdE 💥
+  - Billing metric removed: Ys0YFpIPtEmnO9H2CZVj31T-YDFsgjfg6V7h068L9Xo 💥
+  - Billing metric removed: ib5EpX9ukeuUHRDhB__eIhSUXboFw3lTaFFQiOBNwJE 💥
+  - Billing metric removed: GpUIJH-KG93EPuCJ2L50_zTjy5KW5MnvvH7erxjEdWo 💥
+  - Billing metric removed: yZ7OLk_RfIk-v06FCDO9rxDbZLFVQwuYFBSEpcOMUNA 💥
+  - Billing metric removed: v9c4HYvbtri5gsHJicsRJlvRjDs1QhrJVh1o9-5rj18 💥
+  - Billing metric removed: 12RaAUNJH6BXIqm81fi5rhn8HYndXLkiPABUX2C8efU 💥
+  - Billing metric removed: -ioDNNJayn8K7ZN7po1FiUuh5J0_cm1HWEZWcvjyqWs 💥
+  - Billing metric removed: tYmX-apvZerxhEpfBfb_BUFrMONt6mAKSEI5qsKDZDk 💥
+  - Billing metric removed: HaNBvsmwa4NOa6qfR1d4bY5hwzzqrLECqEYL81JaR_w 💥
+  - Billing metric removed: gatUXj7DawMePZy9GkYdm7yy1njUKYbz3qvTEIjTN1w 💥
+  - Billing metric removed: P8WQVcWKdBdMd6tKYCOavWMIMrJ4GShXV3tMNybc-1E 💥
+  - Billing metric removed: hjvBp8xXwLYMIPHXqwPwC23-Nk2NC1395LOczyDwpuY 💥
+  - Billing metric removed: ek1Dvs_032VhAQQO1VqcKoSRFDjgdiOLm10N1LD94jc 💥
+  - Billing metric removed: rTlTPE-XBDSvLp8mQacvzCg9Fpd2d0IyzGb06tg8vac 💥
+  - Billing metric removed: rDyGatK5j6tgcjLZoFzlaQA1K2IY6SEBbClgXjjgObs 💥
+  - Billing metric removed: igh2fXw-oPRXeZJgh6MbZuBIEk7HqkN0kPIoCKp1Yn4 💥
+  - Billing metric removed: R3isL6b0T_28O1QU-94maUC3ciNul4N2EktIfXBHKPw 💥
+  - Billing metric removed: v9-bQ1EIWvKSZJU_9jkWZshfPWFRwaqf2jg0chnnfRI 💥
+  - Billing metric removed: 3qdRXgH-nww737WBNXq-pD5N9JzxjCUM0gCHlfx7N0A 💥
+
+
 ## 2026-12-14 17:24
 
 **Modified services:**
