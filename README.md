@@ -1,3 +1,364 @@
+## 2026-12-17 06:29
+
+**Modified services:**
+
+- [backup](processed/backup.json)
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to GovCloud US South America (Chile) (To Location: AWS GovCloud (US))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to GovCloud US-East South America (Chile) (To Location: AWS GovCloud (US-East))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to Africa Cape Town South America (Chile) (To Location: Africa (Cape Town))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to Asia Pacific Hong Kong South America (Chile) (To Location: Asia Pacific (Hong Kong))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to Asia Pacific Hyderabad South America (Chile) (To Location: Asia Pacific (Hyderabad))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to Asia Pacific Jakarta South America (Chile) (To Location: Asia Pacific (Jakarta))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to Asia Pacific Melbourne South America (Chile) (To Location: Asia Pacific (Melbourne))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to Asia Pacific Mumbai South America (Chile) (To Location: Asia Pacific (Mumbai))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to Asia Pacific Osaka South America (Chile) (To Location: Asia Pacific (Osaka))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to Asia Pacific Seoul South America (Chile) (To Location: Asia Pacific (Seoul))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to Asia Pacific Singapore South America (Chile) (To Location: Asia Pacific (Singapore))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to Asia Pacific Sydney South America (Chile) (To Location: Asia Pacific (Sydney))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to Asia Pacific Tokyo South America (Chile) (To Location: Asia Pacific (Tokyo))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to Canada Central South America (Chile) (To Location: Canada (Central))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to Canada West Calgary South America (Chile) (To Location: Canada West (Calgary))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to EU Frankfurt South America (Chile) (To Location: EU (Frankfurt))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to EU Ireland South America (Chile) (To Location: EU (Ireland))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to EU London South America (Chile) (To Location: EU (London))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to EU Milan South America (Chile) (To Location: EU (Milan))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to EU Paris South America (Chile) (To Location: EU (Paris))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to EU Spain South America (Chile) (To Location: EU (Spain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to EU Stockholm South America (Chile) (To Location: EU (Stockholm))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to EU Zurich South America (Chile) (To Location: EU (Zurich))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to Israel Tel Aviv South America (Chile) (To Location: Israel (Tel Aviv))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to Middle East Bahrain South America (Chile) (To Location: Middle East (Bahrain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to Middle East UAE South America (Chile) (To Location: Middle East (UAE))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to South America Sao Paulo South America (Chile) (To Location: South America (Sao Paulo))  **$0.02** → **$0.08** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to US East Ohio South America (Chile) (To Location: US East (Ohio))  **$0.01** → **$0.09** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to US West N California South America (Chile) (To Location: US West (N. California))  **$0.02** → **$0.09** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to GovCloud US South America (Chile) (To Location: AWS GovCloud (US))  **$0.04** → **$0.09** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to GovCloud US-East South America (Chile) (To Location: AWS GovCloud (US-East))  **$0.04** → **$0.09** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Africa Cape Town South America (Chile) (To Location: Africa (Cape Town))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Asia Pacific Hong Kong South America (Chile) (To Location: Asia Pacific (Hong Kong))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Asia Pacific Hyderabad South America (Chile) (To Location: Asia Pacific (Hyderabad))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Asia Pacific Jakarta South America (Chile) (To Location: Asia Pacific (Jakarta))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Asia Pacific Malaysia South America (Chile) (To Location: Asia Pacific (Malaysia))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Asia Pacific Melbourne South America (Chile) (To Location: Asia Pacific (Melbourne))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Asia Pacific Mumbai South America (Chile) (To Location: Asia Pacific (Mumbai))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Asia Pacific New Zealand South America (Chile) (To Location: Asia Pacific (New Zealand))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Asia Pacific Osaka South America (Chile) (To Location: Asia Pacific (Osaka))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Asia Pacific Seoul South America (Chile) (To Location: Asia Pacific (Seoul))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Asia Pacific Singapore South America (Chile) (To Location: Asia Pacific (Singapore))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Asia Pacific Sydney South America (Chile) (To Location: Asia Pacific (Sydney))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Asia Pacific Taipei South America (Chile) (To Location: Asia Pacific (Taipei))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Asia Pacific Thailand South America (Chile) (To Location: Asia Pacific (Thailand))  **$0.09** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Asia Pacific Tokyo South America (Chile) (To Location: Asia Pacific (Tokyo))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Canada Central South America (Chile) (To Location: Canada (Central))  **$0.04** → **$0.09** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Canada West Calgary South America (Chile) (To Location: Canada West (Calgary))  **$0.04** → **$0.09** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to EU Frankfurt South America (Chile) (To Location: EU (Frankfurt))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to EU Ireland South America (Chile) (To Location: EU (Ireland))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to EU London South America (Chile) (To Location: EU (London))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to EU Milan South America (Chile) (To Location: EU (Milan))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to EU Paris South America (Chile) (To Location: EU (Paris))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to EU Spain South America (Chile) (To Location: EU (Spain))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to EU Stockholm South America (Chile) (To Location: EU (Stockholm))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to EU Zurich South America (Chile) (To Location: EU (Zurich))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Israel Tel Aviv South America (Chile) (To Location: Israel (Tel Aviv))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Mexico Central South America (Chile) (To Location: Mexico (Central))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Middle East Bahrain South America (Chile) (To Location: Middle East (Bahrain))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to Middle East UAE South America (Chile) (To Location: Middle East (UAE))  **$0.04** → **$0.14** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to South America Sao Paulo South America (Chile) (To Location: South America (Sao Paulo))  **$0.04** → **$0.08** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to US East Ohio South America (Chile) (To Location: US East (Ohio))  **$0.04** → **$0.09** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to US West N California South America (Chile) (To Location: US West (N. California))  **$0.04** → **$0.09** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to GovCloud US South America (Chile) (To Location: AWS GovCloud (US))  **$0.02** → **$0.09** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to GovCloud US-East South America (Chile) (To Location: AWS GovCloud (US-East))  **$0.02** → **$0.09** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to Africa Cape Town South America (Chile) (To Location: Africa (Cape Town))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to Asia Pacific Hong Kong South America (Chile) (To Location: Asia Pacific (Hong Kong))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to Asia Pacific Hyderabad South America (Chile) (To Location: Asia Pacific (Hyderabad))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to Asia Pacific Jakarta South America (Chile) (To Location: Asia Pacific (Jakarta))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to Asia Pacific Melbourne South America (Chile) (To Location: Asia Pacific (Melbourne))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to Asia Pacific Mumbai South America (Chile) (To Location: Asia Pacific (Mumbai))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to Asia Pacific Osaka South America (Chile) (To Location: Asia Pacific (Osaka))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to Asia Pacific Seoul South America (Chile) (To Location: Asia Pacific (Seoul))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to Asia Pacific Singapore South America (Chile) (To Location: Asia Pacific (Singapore))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to Asia Pacific Sydney South America (Chile) (To Location: Asia Pacific (Sydney))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to Asia Pacific Tokyo South America (Chile) (To Location: Asia Pacific (Tokyo))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to Canada Central South America (Chile) (To Location: Canada (Central))  **$0.02** → **$0.09** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to Canada West Calgary South America (Chile) (To Location: Canada West (Calgary))  **$0.02** → **$0.09** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to EU Frankfurt South America (Chile) (To Location: EU (Frankfurt))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to EU Ireland South America (Chile) (To Location: EU (Ireland))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to EU London South America (Chile) (To Location: EU (London))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to EU Milan South America (Chile) (To Location: EU (Milan))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to EU Paris South America (Chile) (To Location: EU (Paris))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to EU Spain South America (Chile) (To Location: EU (Spain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to EU Stockholm South America (Chile) (To Location: EU (Stockholm))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to EU Zurich South America (Chile) (To Location: EU (Zurich))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to Israel Tel Aviv South America (Chile) (To Location: Israel (Tel Aviv))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to Middle East Bahrain South America (Chile) (To Location: Middle East (Bahrain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to Middle East UAE South America (Chile) (To Location: Middle East (UAE))  **$0.02** → **$0.14** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to South America Sao Paulo South America (Chile) (To Location: South America (Sao Paulo))  **$0.02** → **$0.08** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to US East Ohio South America (Chile) (To Location: US East (Ohio))  **$0.01** → **$0.09** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to US West N California South America (Chile) (To Location: US West (N. California))  **$0.02** → **$0.09** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to GovCloud US South America (Chile) (To Location: AWS GovCloud (US))  **$0.02** → **$0.09** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to GovCloud US-East South America (Chile) (To Location: AWS GovCloud (US-East))  **$0.02** → **$0.09** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to Africa Cape Town South America (Chile) (To Location: Africa (Cape Town))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to Asia Pacific Hong Kong South America (Chile) (To Location: Asia Pacific (Hong Kong))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to Asia Pacific Hyderabad South America (Chile) (To Location: Asia Pacific (Hyderabad))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to Asia Pacific Jakarta South America (Chile) (To Location: Asia Pacific (Jakarta))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to Asia Pacific Melbourne South America (Chile) (To Location: Asia Pacific (Melbourne))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to Asia Pacific Mumbai South America (Chile) (To Location: Asia Pacific (Mumbai))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to Asia Pacific Osaka South America (Chile) (To Location: Asia Pacific (Osaka))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to Asia Pacific Seoul South America (Chile) (To Location: Asia Pacific (Seoul))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to Asia Pacific Singapore South America (Chile) (To Location: Asia Pacific (Singapore))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to Asia Pacific Sydney South America (Chile) (To Location: Asia Pacific (Sydney))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to Asia Pacific Tokyo South America (Chile) (To Location: Asia Pacific (Tokyo))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to Canada Central South America (Chile) (To Location: Canada (Central))  **$0.02** → **$0.09** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to Canada West Calgary South America (Chile) (To Location: Canada West (Calgary))  **$0.02** → **$0.09** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to EU Frankfurt South America (Chile) (To Location: EU (Frankfurt))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to EU Ireland South America (Chile) (To Location: EU (Ireland))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to EU London South America (Chile) (To Location: EU (London))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to EU Milan South America (Chile) (To Location: EU (Milan))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to EU Paris South America (Chile) (To Location: EU (Paris))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to EU Spain South America (Chile) (To Location: EU (Spain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to EU Stockholm South America (Chile) (To Location: EU (Stockholm))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to EU Zurich South America (Chile) (To Location: EU (Zurich))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to Israel Tel Aviv South America (Chile) (To Location: Israel (Tel Aviv))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to Middle East Bahrain South America (Chile) (To Location: Middle East (Bahrain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to Middle East UAE South America (Chile) (To Location: Middle East (UAE))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to South America Sao Paulo South America (Chile) (To Location: South America (Sao Paulo))  **$0.02** → **$0.08** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to US East Ohio South America (Chile) (To Location: US East (Ohio))  **$0.01** → **$0.09** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to US West N California South America (Chile) (To Location: US West (N. California))  **$0.02** → **$0.09** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to GovCloud US South America (Chile) (To Location: AWS GovCloud (US))  **$0.04** → **$0.09** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to GovCloud US-East South America (Chile) (To Location: AWS GovCloud (US-East))  **$0.04** → **$0.09** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Africa Cape Town South America (Chile) (To Location: Africa (Cape Town))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Asia Pacific Hong Kong South America (Chile) (To Location: Asia Pacific (Hong Kong))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Asia Pacific Hyderabad South America (Chile) (To Location: Asia Pacific (Hyderabad))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Asia Pacific Jakarta South America (Chile) (To Location: Asia Pacific (Jakarta))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Asia Pacific Malaysia South America (Chile) (To Location: Asia Pacific (Malaysia))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Asia Pacific Melbourne South America (Chile) (To Location: Asia Pacific (Melbourne))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Asia Pacific Mumbai South America (Chile) (To Location: Asia Pacific (Mumbai))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Asia Pacific New Zealand South America (Chile) (To Location: Asia Pacific (New Zealand))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Asia Pacific Osaka South America (Chile) (To Location: Asia Pacific (Osaka))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Asia Pacific Seoul South America (Chile) (To Location: Asia Pacific (Seoul))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Asia Pacific Singapore South America (Chile) (To Location: Asia Pacific (Singapore))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Asia Pacific Sydney South America (Chile) (To Location: Asia Pacific (Sydney))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Asia Pacific Taipei South America (Chile) (To Location: Asia Pacific (Taipei))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Asia Pacific Thailand South America (Chile) (To Location: Asia Pacific (Thailand))  **$0.09** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Asia Pacific Tokyo South America (Chile) (To Location: Asia Pacific (Tokyo))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Canada Central South America (Chile) (To Location: Canada (Central))  **$0.04** → **$0.09** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Canada West Calgary South America (Chile) (To Location: Canada West (Calgary))  **$0.04** → **$0.09** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to EU Frankfurt South America (Chile) (To Location: EU (Frankfurt))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to EU Ireland South America (Chile) (To Location: EU (Ireland))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to EU London South America (Chile) (To Location: EU (London))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to EU Milan South America (Chile) (To Location: EU (Milan))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to EU Paris South America (Chile) (To Location: EU (Paris))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to EU Spain South America (Chile) (To Location: EU (Spain))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to EU Stockholm South America (Chile) (To Location: EU (Stockholm))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to EU Zurich South America (Chile) (To Location: EU (Zurich))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Israel Tel Aviv South America (Chile) (To Location: Israel (Tel Aviv))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Mexico Central South America (Chile) (To Location: Mexico (Central))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Middle East Bahrain South America (Chile) (To Location: Middle East (Bahrain))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to Middle East UAE South America (Chile) (To Location: Middle East (UAE))  **$0.04** → **$0.14** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to South America Sao Paulo South America (Chile) (To Location: South America (Sao Paulo))  **$0.04** → **$0.08** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to US East Ohio South America (Chile) (To Location: US East (Ohio))  **$0.04** → **$0.09** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to US West N California South America (Chile) (To Location: US West (N. California))  **$0.04** → **$0.09** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to GovCloud US South America (Chile) (To Location: AWS GovCloud (US))  **$0.02** → **$0.09** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to GovCloud US-East South America (Chile) (To Location: AWS GovCloud (US-East))  **$0.02** → **$0.09** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Africa Cape Town South America (Chile) (To Location: Africa (Cape Town))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Asia Pacific Hong Kong South America (Chile) (To Location: Asia Pacific (Hong Kong))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Asia Pacific Hyderabad South America (Chile) (To Location: Asia Pacific (Hyderabad))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Asia Pacific Jakarta South America (Chile) (To Location: Asia Pacific (Jakarta))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Asia Pacific Malaysia South America (Chile) (To Location: Asia Pacific (Malaysia))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Asia Pacific Melbourne South America (Chile) (To Location: Asia Pacific (Melbourne))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Asia Pacific Mumbai South America (Chile) (To Location: Asia Pacific (Mumbai))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Asia Pacific New Zealand South America (Chile) (To Location: Asia Pacific (New Zealand))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Asia Pacific Osaka South America (Chile) (To Location: Asia Pacific (Osaka))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Asia Pacific Seoul South America (Chile) (To Location: Asia Pacific (Seoul))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Asia Pacific Singapore South America (Chile) (To Location: Asia Pacific (Singapore))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Asia Pacific Sydney South America (Chile) (To Location: Asia Pacific (Sydney))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Asia Pacific Taipei South America (Chile) (To Location: Asia Pacific (Taipei))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Asia Pacific Thailand South America (Chile) (To Location: Asia Pacific (Thailand))  **$0.09** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Asia Pacific Tokyo South America (Chile) (To Location: Asia Pacific (Tokyo))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Canada Central South America (Chile) (To Location: Canada (Central))  **$0.02** → **$0.09** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Canada West Calgary South America (Chile) (To Location: Canada West (Calgary))  **$0.02** → **$0.09** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to EU Frankfurt South America (Chile) (To Location: EU (Frankfurt))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to EU Ireland South America (Chile) (To Location: EU (Ireland))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to EU London South America (Chile) (To Location: EU (London))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to EU Milan South America (Chile) (To Location: EU (Milan))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to EU Paris South America (Chile) (To Location: EU (Paris))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to EU Spain South America (Chile) (To Location: EU (Spain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to EU Stockholm South America (Chile) (To Location: EU (Stockholm))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to EU Zurich South America (Chile) (To Location: EU (Zurich))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Israel Tel Aviv South America (Chile) (To Location: Israel (Tel Aviv))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Mexico Central South America (Chile) (To Location: Mexico (Central))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Middle East Bahrain South America (Chile) (To Location: Middle East (Bahrain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to Middle East UAE South America (Chile) (To Location: Middle East (UAE))  **$0.02** → **$0.14** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to South America Sao Paulo South America (Chile) (To Location: South America (Sao Paulo))  **$0.02** → **$0.08** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to US East Ohio South America (Chile) (To Location: US East (Ohio))  **$0.02** → **$0.09** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to US West N California South America (Chile) (To Location: US West (N. California))  **$0.02** → **$0.09** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Africa Cape Town South America (Chile) (To Location: Africa (Cape Town))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Asia Pacific Hong Kong South America (Chile) (To Location: Asia Pacific (Hong Kong))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Asia Pacific Hyderabad South America (Chile) (To Location: Asia Pacific (Hyderabad))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Asia Pacific Jakarta South America (Chile) (To Location: Asia Pacific (Jakarta))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Asia Pacific Malaysia South America (Chile) (To Location: Asia Pacific (Malaysia))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Asia Pacific Melbourne South America (Chile) (To Location: Asia Pacific (Melbourne))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Asia Pacific Mumbai South America (Chile) (To Location: Asia Pacific (Mumbai))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Asia Pacific New Zealand South America (Chile) (To Location: Asia Pacific (New Zealand))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Asia Pacific Osaka South America (Chile) (To Location: Asia Pacific (Osaka))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Asia Pacific Seoul South America (Chile) (To Location: Asia Pacific (Seoul))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Asia Pacific Singapore South America (Chile) (To Location: Asia Pacific (Singapore))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Asia Pacific Sydney South America (Chile) (To Location: Asia Pacific (Sydney))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Asia Pacific Taipei South America (Chile) (To Location: Asia Pacific (Taipei))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Asia Pacific Thailand South America (Chile) (To Location: Asia Pacific (Thailand))  **$0.09** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Asia Pacific Tokyo South America (Chile) (To Location: Asia Pacific (Tokyo))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Canada Central South America (Chile) (To Location: Canada (Central))  **$0.02** → **$0.09** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Canada West Calgary South America (Chile) (To Location: Canada West (Calgary))  **$0.02** → **$0.09** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to EU Frankfurt South America (Chile) (To Location: EU (Frankfurt))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to EU Ireland South America (Chile) (To Location: EU (Ireland))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to EU London South America (Chile) (To Location: EU (London))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to EU Milan South America (Chile) (To Location: EU (Milan))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to EU Paris South America (Chile) (To Location: EU (Paris))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to EU Spain South America (Chile) (To Location: EU (Spain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to EU Stockholm South America (Chile) (To Location: EU (Stockholm))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to EU Zurich South America (Chile) (To Location: EU (Zurich))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Israel Tel Aviv South America (Chile) (To Location: Israel (Tel Aviv))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Mexico Central South America (Chile) (To Location: Mexico (Central))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Middle East Bahrain South America (Chile) (To Location: Middle East (Bahrain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to Middle East UAE South America (Chile) (To Location: Middle East (UAE))  **$0.02** → **$0.14** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to South America Sao Paulo South America (Chile) (To Location: South America (Sao Paulo))  **$0.02** → **$0.08** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to US East Ohio South America (Chile) (To Location: US East (Ohio))  **$0.01** → **$0.09** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to US West N California South America (Chile) (To Location: US West (N. California))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to GovCloud US South America (Chile) (To Location: AWS GovCloud (US))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to GovCloud US-East South America (Chile) (To Location: AWS GovCloud (US-East))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to Africa Cape Town South America (Chile) (To Location: Africa (Cape Town))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to Asia Pacific Hong Kong South America (Chile) (To Location: Asia Pacific (Hong Kong))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to Asia Pacific Hyderabad South America (Chile) (To Location: Asia Pacific (Hyderabad))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to Asia Pacific Jakarta South America (Chile) (To Location: Asia Pacific (Jakarta))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to Asia Pacific Melbourne South America (Chile) (To Location: Asia Pacific (Melbourne))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to Asia Pacific Mumbai South America (Chile) (To Location: Asia Pacific (Mumbai))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to Asia Pacific Osaka South America (Chile) (To Location: Asia Pacific (Osaka))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to Asia Pacific Seoul South America (Chile) (To Location: Asia Pacific (Seoul))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to Asia Pacific Singapore South America (Chile) (To Location: Asia Pacific (Singapore))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to Asia Pacific Sydney South America (Chile) (To Location: Asia Pacific (Sydney))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to Asia Pacific Tokyo South America (Chile) (To Location: Asia Pacific (Tokyo))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to Canada Central South America (Chile) (To Location: Canada (Central))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to Canada West Calgary South America (Chile) (To Location: Canada West (Calgary))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to EU Frankfurt South America (Chile) (To Location: EU (Frankfurt))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to EU Ireland South America (Chile) (To Location: EU (Ireland))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to EU London South America (Chile) (To Location: EU (London))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to EU Milan South America (Chile) (To Location: EU (Milan))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to EU Paris South America (Chile) (To Location: EU (Paris))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to EU Spain South America (Chile) (To Location: EU (Spain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to EU Stockholm South America (Chile) (To Location: EU (Stockholm))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to EU Zurich South America (Chile) (To Location: EU (Zurich))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to Israel Tel Aviv South America (Chile) (To Location: Israel (Tel Aviv))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to Middle East Bahrain South America (Chile) (To Location: Middle East (Bahrain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to Middle East UAE South America (Chile) (To Location: Middle East (UAE))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to South America Sao Paulo South America (Chile) (To Location: South America (Sao Paulo))  **$0.02** → **$0.08** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to US East Ohio South America (Chile) (To Location: US East (Ohio))  **$0.01** → **$0.09** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to US West N California South America (Chile) (To Location: US West (N. California))  **$0.02** → **$0.09** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Africa (Cape Town))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Asia Pacific (Hong Kong))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Asia Pacific (Hyderabad))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Asia Pacific (Jakarta))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Asia Pacific (Malaysia))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Asia Pacific (Melbourne))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Asia Pacific (Mumbai))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Asia Pacific (New Zealand))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Asia Pacific (Osaka))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Asia Pacific (Seoul))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Asia Pacific (Singapore))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Asia Pacific (Sydney))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Asia Pacific (Taipei))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Asia Pacific (Thailand))  **$0.09** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Asia Pacific (Tokyo))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Canada (Central))  **$0.02** → **$0.09** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Canada West (Calgary))  **$0.02** → **$0.09** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: EU (Frankfurt))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: EU (Ireland))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: EU (London))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: EU (Milan))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: EU (Paris))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: EU (Spain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: EU (Stockholm))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: EU (Zurich))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Israel (Tel Aviv))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: Mexico (Central))  **$0.02** → **$0.14** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: South America (Sao Paulo))  **$0.02** → **$0.08** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: US East (Ohio))  **$0.01** → **$0.09** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: US West (N. California))  **$0.02** → **$0.09** 🤑
+  - Price increased: [RDS AWSBackup-DataTransfer] South America (Chile) (To Location: US West (Oregon))  **$0.02** → **$0.09** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to GovCloud US South America (Chile) (To Location: AWS GovCloud (US))  **$0.02** → **$0.09** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to GovCloud US-East South America (Chile) (To Location: AWS GovCloud (US-East))  **$0.02** → **$0.09** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Africa Cape Town South America (Chile) (To Location: Africa (Cape Town))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Asia Pacific Hong Kong South America (Chile) (To Location: Asia Pacific (Hong Kong))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Asia Pacific Hyderabad South America (Chile) (To Location: Asia Pacific (Hyderabad))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Asia Pacific Jakarta South America (Chile) (To Location: Asia Pacific (Jakarta))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Asia Pacific Malaysia South America (Chile) (To Location: Asia Pacific (Malaysia))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Asia Pacific Melbourne South America (Chile) (To Location: Asia Pacific (Melbourne))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Asia Pacific Mumbai South America (Chile) (To Location: Asia Pacific (Mumbai))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Asia Pacific New Zealand South America (Chile) (To Location: Asia Pacific (New Zealand))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Asia Pacific Osaka South America (Chile) (To Location: Asia Pacific (Osaka))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Asia Pacific Seoul South America (Chile) (To Location: Asia Pacific (Seoul))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Asia Pacific Singapore South America (Chile) (To Location: Asia Pacific (Singapore))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Asia Pacific Sydney South America (Chile) (To Location: Asia Pacific (Sydney))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Asia Pacific Taipei South America (Chile) (To Location: Asia Pacific (Taipei))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Asia Pacific Thailand South America (Chile) (To Location: Asia Pacific (Thailand))  **$0.09** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Asia Pacific Tokyo South America (Chile) (To Location: Asia Pacific (Tokyo))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Canada Central South America (Chile) (To Location: Canada (Central))  **$0.02** → **$0.09** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Canada West Calgary South America (Chile) (To Location: Canada West (Calgary))  **$0.02** → **$0.09** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to EU Frankfurt South America (Chile) (To Location: EU (Frankfurt))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to EU Ireland South America (Chile) (To Location: EU (Ireland))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to EU London South America (Chile) (To Location: EU (London))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to EU Milan South America (Chile) (To Location: EU (Milan))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to EU Paris South America (Chile) (To Location: EU (Paris))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to EU Spain South America (Chile) (To Location: EU (Spain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to EU Stockholm South America (Chile) (To Location: EU (Stockholm))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to EU Zurich South America (Chile) (To Location: EU (Zurich))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Israel Tel Aviv South America (Chile) (To Location: Israel (Tel Aviv))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Mexico Central South America (Chile) (To Location: Mexico (Central))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Middle East Bahrain South America (Chile) (To Location: Middle East (Bahrain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to Middle East UAE South America (Chile) (To Location: Middle East (UAE))  **$0.02** → **$0.14** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to South America Sao Paulo South America (Chile) (To Location: South America (Sao Paulo))  **$0.02** → **$0.08** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to US East Ohio South America (Chile) (To Location: US East (Ohio))  **$0.02** → **$0.09** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to US West N California South America (Chile) (To Location: US West (N. California))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to GovCloud US South America (Chile) (To Location: AWS GovCloud (US))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to GovCloud US-East South America (Chile) (To Location: AWS GovCloud (US-East))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to Africa Cape Town South America (Chile) (To Location: Africa (Cape Town))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to Asia Pacific Hong Kong South America (Chile) (To Location: Asia Pacific (Hong Kong))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to Asia Pacific Hyderabad South America (Chile) (To Location: Asia Pacific (Hyderabad))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to Asia Pacific Jakarta South America (Chile) (To Location: Asia Pacific (Jakarta))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to Asia Pacific Melbourne South America (Chile) (To Location: Asia Pacific (Melbourne))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to Asia Pacific Mumbai South America (Chile) (To Location: Asia Pacific (Mumbai))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to Asia Pacific Osaka South America (Chile) (To Location: Asia Pacific (Osaka))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to Asia Pacific Seoul South America (Chile) (To Location: Asia Pacific (Seoul))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to Asia Pacific Singapore South America (Chile) (To Location: Asia Pacific (Singapore))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to Asia Pacific Sydney South America (Chile) (To Location: Asia Pacific (Sydney))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to Asia Pacific Tokyo South America (Chile) (To Location: Asia Pacific (Tokyo))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to Canada Central South America (Chile) (To Location: Canada (Central))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to Canada West Calgary South America (Chile) (To Location: Canada West (Calgary))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to EU Frankfurt South America (Chile) (To Location: EU (Frankfurt))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to EU Ireland South America (Chile) (To Location: EU (Ireland))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to EU London South America (Chile) (To Location: EU (London))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to EU Milan South America (Chile) (To Location: EU (Milan))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to EU Paris South America (Chile) (To Location: EU (Paris))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to EU Spain South America (Chile) (To Location: EU (Spain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to EU Stockholm South America (Chile) (To Location: EU (Stockholm))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to EU Zurich South America (Chile) (To Location: EU (Zurich))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to Israel Tel Aviv South America (Chile) (To Location: Israel (Tel Aviv))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to Middle East Bahrain South America (Chile) (To Location: Middle East (Bahrain))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to Middle East UAE South America (Chile) (To Location: Middle East (UAE))  **$0.02** → **$0.14** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to South America Sao Paulo South America (Chile) (To Location: South America (Sao Paulo))  **$0.02** → **$0.08** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to US East Ohio South America (Chile) (To Location: US East (Ohio))  **$0.01** → **$0.09** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to US West N California South America (Chile) (To Location: US West (N. California))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Aurora AWSBackup-DataTransfer] Aurora AWSBackup-DataTransfer to US West Oregon South America (Chile) (To Location: US West (Oregon))  **$0.02** → **$0.09** 🤑
+  - Price increased: [DDB AWSBackup-DataTransfer] DDB AWSBackup-DataTransfer to US West Oregon South America (Chile) (To Location: US West (Oregon))  **$0.04** → **$0.09** 🤑
+  - Price increased: [EBS AWSBackup-DataTransfer] EBS AWSBackup-DataTransfer to US West Oregon South America (Chile) (To Location: US West (Oregon))  **$0.02** → **$0.09** 🤑
+  - Price increased: [EFS AWSBackup-DataTransfer] EFS AWSBackup-DataTransfer to US West Oregon South America (Chile) (To Location: US West (Oregon))  **$0.04** → **$0.09** 🤑
+  - Price increased: [EKS AWSBackup-DataTransfer] EKS AWSBackup-DataTransfer to US West Oregon South America (Chile) (To Location: US West (Oregon))  **$0.02** → **$0.09** 🤑
+  - Price increased: [FSx AWSBackup-DataTransfer] FSx AWSBackup-DataTransfer to US West Oregon South America (Chile) (To Location: US West (Oregon))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Neptune AWSBackup-DataTransfer] Neptune AWSBackup-DataTransfer to US West Oregon South America (Chile) (To Location: US West (Oregon))  **$0.02** → **$0.09** 🤑
+  - Price increased: [S3 AWSBackup-DataTransfer] S3 AWSBackup-DataTransfer to US West Oregon South America (Chile) (To Location: US West (Oregon))  **$0.02** → **$0.09** 🤑
+  - Price increased: [Storage Gateway AWSBackup-DataTransfer] Storage Gateway AWSBackup-DataTransfer to US West Oregon South America (Chile) (To Location: US West (Oregon))  **$0.02** → **$0.09** 🤑
+  - Price increased: [DocumentDB AWSBackup-DataTransfer] DocumentDB AWSBackup-DataTransfer to US West Oregon South America (Chile) (To Location: US West (Oregon))  **$0.02** → **$0.09** 🤑
+
+
 ## 2026-12-16 20:21
 
 **Modified services:**
