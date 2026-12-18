@@ -1,3 +1,12 @@
+## 2026-12-18 02:25
+
+**Modified services:**
+
+- [backup](processed/backup.json)
+  - Price decreased: Backup Storage per Count South America (Chile)  **$0.00** → **$0.00** 💸
+  - Price decreased: Backup Storage per Count-month South America (Chile)  **$0.00** → **$0.00** 💸
+
+
 ## 2026-12-17 20:23
 
 **Modified services:**
