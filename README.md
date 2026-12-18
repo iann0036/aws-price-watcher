@@ -1,3 +1,75 @@
+## 2026-12-18 23:22
+
+**Modified services:**
+
+- [contactcentertelecomm](processed/contactcentertelecomm.json)
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Mayotte 0 Inf Africa (Cape Town) (Country: Mayotte)  **$0.67** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Mayotte 0 Inf Asia Pacific (Tokyo) (Country: Mayotte)  **$0.52** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Mayotte 0 Inf Asia Pacific (Seoul) (Country: Mayotte)  **$0.52** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Mayotte 0 Inf Asia Pacific (Osaka) (Country: Mayotte)  **$0.52** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Mayotte 0 Inf Asia Pacific (Singapore) (Country: Mayotte)  **$0.52** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Mayotte 0 Inf Asia Pacific (Sydney) (Country: Mayotte)  **$0.52** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Mayotte 0 Inf Canada (Central) (Country: Mayotte)  **$0.62** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Mayotte 0 Inf EU (Frankfurt) (Country: Mayotte)  **$0.52** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Mayotte 0 Inf EU (London) (Country: Mayotte)  **$0.52** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Mayotte 0 Inf US East (N. Virginia) (Country: Mayotte)  **$0.62** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Mayotte 0 Inf US West (Oregon) (Country: Mayotte)  **$0.62** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Guadeloupe 0 Inf Africa (Cape Town) (Country: Guadeloupe)  **$0.37** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Guadeloupe 0 Inf Asia Pacific (Tokyo) (Country: Guadeloupe)  **$0.45** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Guadeloupe 0 Inf Asia Pacific (Seoul) (Country: Guadeloupe)  **$0.45** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Guadeloupe 0 Inf Asia Pacific (Osaka) (Country: Guadeloupe)  **$0.45** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Guadeloupe 0 Inf Asia Pacific (Singapore) (Country: Guadeloupe)  **$0.45** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Guadeloupe 0 Inf Asia Pacific (Sydney) (Country: Guadeloupe)  **$0.45** → **$0.14** 💸
+  - Price increased: [Outbound Call Toll] Outbound Call Toll Guadeloupe 0 Inf Canada (Central) (Country: Guadeloupe)  **$0.13** → **$0.14** 🤑
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Guadeloupe 0 Inf EU (Frankfurt) (Country: Guadeloupe)  **$0.45** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Guadeloupe 0 Inf EU (London) (Country: Guadeloupe)  **$0.45** → **$0.14** 💸
+  - Price increased: [Outbound Call Toll] Outbound Call Toll Guadeloupe 0 Inf US East (N. Virginia) (Country: Guadeloupe)  **$0.13** → **$0.14** 🤑
+  - Price increased: [Outbound Call Toll] Outbound Call Toll Guadeloupe 0 Inf US West (Oregon) (Country: Guadeloupe)  **$0.13** → **$0.14** 🤑
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll French Guiana 0 Inf Africa (Cape Town) (Country: French Guiana)  **$0.38** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll French Guiana 0 Inf Asia Pacific (Tokyo) (Country: French Guiana)  **$0.46** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll French Guiana 0 Inf Asia Pacific (Seoul) (Country: French Guiana)  **$0.46** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll French Guiana 0 Inf Asia Pacific (Osaka) (Country: French Guiana)  **$0.46** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll French Guiana 0 Inf Asia Pacific (Singapore) (Country: French Guiana)  **$0.46** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll French Guiana 0 Inf Asia Pacific (Sydney) (Country: French Guiana)  **$0.46** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll French Guiana 0 Inf Canada (Central) (Country: French Guiana)  **$0.35** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll French Guiana 0 Inf EU (Frankfurt) (Country: French Guiana)  **$0.46** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll French Guiana 0 Inf EU (London) (Country: French Guiana)  **$0.46** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll French Guiana 0 Inf US East (N. Virginia) (Country: French Guiana)  **$0.35** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll French Guiana 0 Inf US West (Oregon) (Country: French Guiana)  **$0.35** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll South Africa 0 Inf Asia Pacific (Tokyo) (Country: South Africa)  **$0.17** → **$0.02** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll South Africa 0 Inf Asia Pacific (Seoul) (Country: South Africa)  **$0.17** → **$0.02** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll South Africa 0 Inf Asia Pacific (Osaka) (Country: South Africa)  **$0.17** → **$0.02** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll South Africa 0 Inf Asia Pacific (Singapore) (Country: South Africa)  **$0.17** → **$0.02** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll South Africa 0 Inf Asia Pacific (Sydney) (Country: South Africa)  **$0.17** → **$0.02** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll South Africa 0 Inf Canada (Central) (Country: South Africa)  **$0.10** → **$0.02** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll South Africa 0 Inf EU (Frankfurt) (Country: South Africa)  **$0.17** → **$0.02** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll South Africa 0 Inf EU (London) (Country: South Africa)  **$0.17** → **$0.02** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll South Africa 0 Inf US East (N. Virginia) (Country: South Africa)  **$0.10** → **$0.02** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll South Africa 0 Inf US West (Oregon) (Country: South Africa)  **$0.10** → **$0.02** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Reunion 0 Inf Africa (Cape Town) (Country: Reunion)  **$0.80** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Reunion 0 Inf Asia Pacific (Tokyo) (Country: Reunion)  **$1.05** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Reunion 0 Inf Asia Pacific (Seoul) (Country: Reunion)  **$1.05** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Reunion 0 Inf Asia Pacific (Osaka) (Country: Reunion)  **$1.05** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Reunion 0 Inf Asia Pacific (Singapore) (Country: Reunion)  **$1.05** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Reunion 0 Inf Asia Pacific (Sydney) (Country: Reunion)  **$1.05** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Reunion 0 Inf Canada (Central) (Country: Reunion)  **$0.22** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Reunion 0 Inf EU (Frankfurt) (Country: Reunion)  **$1.05** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Reunion 0 Inf EU (London) (Country: Reunion)  **$1.05** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Reunion 0 Inf US East (N. Virginia) (Country: Reunion)  **$0.22** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Reunion 0 Inf US West (Oregon) (Country: Reunion)  **$0.22** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Martinique 0 Inf Africa (Cape Town) (Country: Martinique)  **$0.38** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Martinique 0 Inf Asia Pacific (Tokyo) (Country: Martinique)  **$0.22** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Martinique 0 Inf Asia Pacific (Seoul) (Country: Martinique)  **$0.22** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Martinique 0 Inf Asia Pacific (Osaka) (Country: Martinique)  **$0.22** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Martinique 0 Inf Asia Pacific (Singapore) (Country: Martinique)  **$0.22** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Martinique 0 Inf Asia Pacific (Sydney) (Country: Martinique)  **$0.22** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Martinique 0 Inf Canada (Central) (Country: Martinique)  **$0.22** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Martinique 0 Inf EU (Frankfurt) (Country: Martinique)  **$0.22** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Martinique 0 Inf EU (London) (Country: Martinique)  **$0.22** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Martinique 0 Inf US East (N. Virginia) (Country: Martinique)  **$0.22** → **$0.14** 💸
+  - Price decreased: [Outbound Call Toll] Outbound Call Toll Martinique 0 Inf US West (Oregon) (Country: Martinique)  **$0.22** → **$0.14** 💸
+
+
 ## 2026-12-18 12:26
 
 **Modified services:**
