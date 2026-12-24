@@ -1,3 +1,14 @@
+## 2026-12-24 11:21
+
+**Modified services:**
+
+- [backup](processed/backup.json)
+  - Billing metric removed: [DocumentDB AWSBackup-DataTransfer] 💥
+  - Billing metric removed: [FSx AWSBackup-DataTransfer] 💥
+  - Billing metric removed: [Neptune AWSBackup-DataTransfer] 💥
+  - Billing metric removed: [Storage Gateway AWSBackup-DataTransfer] 💥
+
+
 ## 2026-12-18 23:22
 
 **Modified services:**
